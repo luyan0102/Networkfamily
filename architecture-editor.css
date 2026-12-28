@@ -1,0 +1,102 @@
+/* Architecture editing, review status and accessible dialog styles. */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+.architecture-status { display: flex; align-items: center; gap: 9px; margin: 13px 20px 0; padding: 9px 11px; border: 1px solid rgba(84,240,184,.17); border-radius: 9px; background: rgba(84,240,184,.035); color: var(--muted); font-size: 10px; line-height: 1.5; }
+.arch-mode-icon { color: var(--mint); font-size: 15px; }
+.arch-status-badges { display: flex; gap: 6px; margin-left: auto; flex-shrink: 0; }
+.arch-auto-chip, .arch-manual-chip, .arch-sync-chip { padding: 2px 7px; border: 1px solid rgba(84,240,184,.25); border-radius: 99px; color: var(--mint); font: 9px var(--mono); white-space: nowrap; }
+.arch-manual-chip { color: var(--purple); border-color: rgba(167,123,255,.35); background: rgba(167,123,255,.08); }
+.arch-sync-chip { color: var(--cyan); border-color: rgba(90,215,255,.25); }
+.btn-edit-topology { min-height: 32px; padding: 5px 11px; color: var(--mint); border-color: rgba(84,240,184,.32); background: rgba(84,240,184,.07); }
+.btn-edit-topology[aria-pressed="false"] { color: var(--text-2); border-color: var(--line); background: rgba(14,19,30,.5); }
+.architecture-status:has(.arch-manual-chip) { border-color: rgba(167,123,255,.25); background: rgba(167,123,255,.035); }
+.topo-node[data-node-key] { cursor: pointer; outline: none; }
+.topo-node[data-node-key]:focus-visible .topo-node-box, .topo-node[data-node-key]:hover .topo-node-box { stroke: var(--mint); stroke-width: 1.8; filter: drop-shadow(0 0 9px rgba(84,240,184,.18)); }
+.topo-node-edit { display: none; }
+.architecture-editing .topo-node-edit { display: block; }
+.architecture-editing .topo-node-title { max-width: calc(100% - 20px); }
+.topo-node[data-node-key]:focus-visible { outline: none; }
+.topo-manual-label { fill: var(--purple); font: 6.5px var(--mono); letter-spacing: .04em; }
+.topo-node[data-node-key].manual .topo-node-box { stroke: var(--purple); stroke-width: 1.5; }
+.tag.manual { display: inline-flex; color: var(--purple); border-color: rgba(167,123,255,.3); background: rgba(167,123,255,.08); }
+.filter-chip.manual-filter { color: var(--purple); border-color: rgba(167,123,255,.32); }
+.filter-chip.manual-filter.active { color: #100921; background: var(--purple); border-color: var(--purple); }
+.item-row:has(.tag.manual) { background: rgba(167,123,255,.025); }
+.mobile-results-jump { display: none; }
+.table-wrap:focus-visible { outline: 2px solid var(--mint); outline-offset: -2px; }
+
+.architecture-dialog { width: min(720px, calc(100vw - 30px)); max-height: min(90dvh, 880px); margin: auto; padding: 0; overflow: auto; border: 1px solid rgba(167,123,255,.35); border-radius: 18px; background: linear-gradient(145deg,#131a29,#0a101a 70%); color: var(--text); box-shadow: 0 32px 100px rgba(0,0,0,.65); scrollbar-width: thin; }
+.architecture-dialog::backdrop { background: rgba(3,5,10,.76); backdrop-filter: blur(9px); }
+.architecture-dialog form { padding: 24px; }
+.arch-dialog-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 20px; }
+.arch-dialog-head h2 { margin: 6px 0 4px; font-size: 23px; letter-spacing: -.02em; }
+.arch-dialog-head p { margin: 0; color: var(--muted); font-size: 11px; }
+.arch-dialog-head .icon-btn { flex: 0 0 36px; width: 36px; height: 36px; font-size: 21px; }
+.arch-edit-fields { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 14px; }
+.arch-number-field, .arch-select-field { display: flex; flex-direction: column; gap: 7px; }
+.arch-number-field > span, .arch-select-field > span { display: flex; align-items: center; justify-content: space-between; gap: 5px; color: var(--text-2); font-size: 12px; font-weight: 600; }
+.arch-number-field small { color: var(--muted-2); font-size: 9px; font-weight: 400; }
+.arch-edit-fields input, .arch-edit-fields select { height: 44px; border-color: var(--line-strong); background: rgba(5,9,16,.68); font-size: 14px; }
+#architectureNumber { font: 22px var(--mono); color: var(--mint); }
+.arch-field-note { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 10px; line-height: 1.6; }
+.arch-validation { margin-top: 14px; padding: 10px 12px; border: 1px solid rgba(255,127,148,.3); border-radius: 9px; color: var(--rose); background: rgba(255,127,148,.06); font-size: 11px; line-height: 1.55; }
+.arch-preview { margin-top: 20px; padding: 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(5,9,16,.42); }
+.arch-preview-title { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 9px; color: var(--text-2); font-size: 11px; font-weight: 600; }
+.arch-preview-title b { font: 10px var(--mono); color: var(--mint); }
+.arch-diff-row { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 9px 0; border-bottom: 1px solid rgba(174,197,230,.075); }
+.arch-diff-row:last-child { border-bottom: 0; }
+.arch-diff-row > span { min-width: 0; color: var(--muted); font-size: 10.5px; line-height: 1.5; }
+.arch-diff-row > span > small { display: block; color: var(--muted-2); font: 8px var(--mono); }
+.arch-diff-row > b { flex-shrink: 0; color: var(--text); font: 11px var(--mono); white-space: nowrap; }
+.arch-diff-row i { padding: 0 5px; color: var(--mint); font-style: normal; }
+.arch-diff-row b small { color: var(--muted); font-size: 9px; }
+.arch-empty { margin: 7px 0; color: var(--muted); font-size: 11px; line-height: 1.6; }
+.arch-preview-warning { margin: 8px 0 0; color: var(--amber); font-size: 10px; line-height: 1.55; }
+.arch-dialog-foot { display: flex; align-items: center; justify-content: flex-end; gap: 9px; flex-wrap: wrap; margin-top: 20px; }
+.arch-dialog-foot .btn { min-height: 40px; }
+.arch-revision { margin-right: auto; color: var(--muted-2); font: 9px var(--mono); }
+#architectureRestoreBtn { margin-right: auto; color: var(--purple); font-size: 10px; }
+#architectureRestoreBtn + .arch-revision { margin-right: 0; }
+#architectureApplyBtn { min-width: 176px; }
+#architectureApplyBtn:disabled { cursor: not-allowed; opacity: .38; box-shadow: none; }
+.arch-app-groups { grid-column: 1 / -1; display: flex; flex-direction: column; gap: 8px; }
+.arch-app-row { display: grid; grid-template-columns: 1fr 132px 38px; gap: 8px; align-items: center; }
+.arch-app-row label { position: relative; }
+.arch-app-row label span { position: absolute; top: 13px; right: 11px; color: var(--muted); font-size: 10px; }
+.arch-app-row .app-remove { min-height: 40px; padding: 0; font-size: 19px; }
+.arch-app-row .app-remove:disabled { opacity: .3; }
+.arch-add-group { grid-column: 1 / -1; min-height: 38px; border: 1px dashed rgba(84,240,184,.35); border-radius: 8px; background: rgba(84,240,184,.04); color: var(--mint); font-size: 11px; }
+
+@media (min-width: 1081px) {
+  .sidebar { position: sticky; top: 84px; max-height: calc(100dvh - 100px); overflow-y: auto; }
+  .sidebar-cta { position: sticky; bottom: 0; z-index: 2; background: linear-gradient(transparent, #0c121d 15%); padding-top: 20px; }
+}
+@media (max-width: 1200px) {
+  .architecture-status { flex-wrap: wrap; }
+  .arch-status-badges { width: 100%; margin: 0 0 0 24px; }
+}
+@media (max-width: 1080px) {
+  .mobile-results-jump { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 42px; margin-top: 10px; border: 1px solid rgba(84,240,184,.3); border-radius: 9px; color: var(--mint); background: rgba(84,240,184,.05); font-size: 11px; }
+}
+@media (max-width: 760px) {
+  .diagram-actions { gap: 7px; }
+  .diagram-actions .legend { display: none; }
+  .architecture-status { margin: 10px 12px 0; font-size: 9px; }
+  .arch-status-badges { margin-left: 0; }
+  .architecture-dialog { width: calc(100vw - 18px); max-height: 92dvh; border-radius: 14px; }
+  .architecture-dialog form { padding: 17px; }
+  .arch-dialog-head { margin-bottom: 15px; }
+  .arch-dialog-head h2 { font-size: 20px; }
+  .arch-edit-fields { grid-template-columns: 1fr; }
+  .arch-diff-row { align-items: flex-start; flex-direction: column; gap: 5px; }
+  .arch-dialog-foot { align-items: stretch; }
+  .arch-dialog-foot .btn { flex: 1 1 44%; min-height: 44px; }
+  .arch-revision { width: 100%; margin-bottom: 2px; }
+  #architectureApplyBtn { min-width: 50%; }
+  .arch-app-row { grid-template-columns: minmax(0,1fr) 92px 40px; }
+  .app-group-main { grid-template-columns: minmax(0,1fr) 85px 40px; }
+  .app-remove { width: 40px; height: 40px; }
+  .topology-host { min-width: 980px; }
+  .architecture-dialog .icon-btn { width: 40px; height: 40px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+@media print { .architecture-status, .btn-edit-topology, .reset-architecture, .architecture-dialog, .mobile-results-jump { display: none !important; } }

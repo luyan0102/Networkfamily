@@ -1,0 +1,26 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { createRequire } from 'node:module';
+const require = createRequire(import.meta.url);
+
+for(const file of ['engine.js','architecture.js','engine-ib.js','topology-catalog.js','materials.js','topology-engine.js']) require(path.resolve('js',file));
+const input={racks:112,hpsServers:64,hpsPortForm:'400Gx2',appServerGroups:[{form:'200Gx2',qty:64}],includeOptics:true,includeCabling:true};
+const results={};
+const base=globalThis.BOMEngineIB.calculate(input);
+const graph=globalThis.TopologyEngine.fromResult(base);
+const noop=globalThis.TopologyEngine.buildResult(graph);
+results.ibNoChange={base:{optics:base.oob.optics100,switches:base.oob.switchCount,total:base.stats.totalOptics},build:{optics:noop.result.oob.optics100,switches:noop.result.oob.switchCount,total:noop.result.stats.totalOptics}};
+const overridden=globalThis.BOMEngineIB.calculate({...input,architectureOverrides:{computeLeaf:128}});
+results.ibLeaf128={leaves:overridden.compute.leaves,down:overridden.compute.leafDownOptics||overridden.compute.trayLeafLinks/2,leafUp:overridden.compute.leafSpineLinks,size:overridden.compute.switchOptics,nodesHad:overridden.compute.switchCount};
+const first=globalThis.TopologyEngine.buildResult(graph).result;
+graph.baseResult={...first};
+delete graph.baseResult.topology;
+const second=globalThis.TopologyEngine.buildResult(graph).result;
+results.immediateResave={first:first.stats.totalOptics,second:second.stats.totalOptics,calculateCount:first.compute.leafSpineLinks,postTwo:second.compute.leafSpineLinks};
+const matches=[];
+const destination=path.resolve('artifacts/supervision-source-cases.json');
+fs.writeFileSync(destination,JSON.stringify(results,null,2));
+if(results.ibNoChange.base.optics!==results.ibNoChange.build.optics||results.ibNoChange.base.total!==results.ibNoChange.build.total||base.oob.switchCount!==noop.result.oob.switchCount)matches.push('IB unchanged OOB (role and totals) differs');
+if(overridden.compute.switchOptics!==13312)matches.push('IB manual per-leaf rounding mismatch');
+if(first.stats.totalOptics!==second.stats.totalOptics)matches.push('Immediate redo changed optical total');
+console.log(JSON.stringify({results,remaining:matches,destination},null,2));

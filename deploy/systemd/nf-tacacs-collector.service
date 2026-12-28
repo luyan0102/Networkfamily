@@ -1,0 +1,14 @@
+[Unit]
+Description=NetworkFamily TACACS+ log collector
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=aolani
+Group=aolani
+EnvironmentFile=/opt/networkfamily/deploy/.collector-env
+ExecStart=/usr/bin/python3 /opt/networkfamily/scripts/tacacs_collector.py --once
+TimeoutStartSec=120
+NoNewPrivileges=true
+PrivateTmp=true

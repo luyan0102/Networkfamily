@@ -1,0 +1,61 @@
+.dw-panel { max-width: 1640px; margin: 14px auto 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg, var(--panel-2), var(--panel-solid)); box-shadow: var(--shadow); }
+.dw-panel[hidden] { display: none !important; }
+.dw-head { display: flex; justify-content: space-between; gap: 14px; flex-wrap: wrap; align-items: flex-start; margin-bottom: 10px; }
+.dw-head h2 { margin: 4px 0 2px; color: var(--text); font: 650 var(--pc-font-title) var(--font); letter-spacing: -.02em; }
+.dw-head p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.65; max-width: 900px; }
+.dw-badges { display: flex; gap: 6px; flex-wrap: wrap; }
+.dw-badge { padding: 3px 8px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font: 10px var(--mono); white-space: nowrap; }
+.dw-badge.ok { color: var(--mint); border-color: rgba(84,240,184,.4); background: var(--green-dim); }
+.dw-badge.warn { color: var(--amber); border-color: rgba(255,196,107,.4); background: var(--amber-dim); }
+.dw-actions, .dw-inline-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.dw-actions { margin-bottom: 10px; }
+.dw-hint { color: var(--muted); font-size: 11px; line-height: 1.6; margin: 0 0 8px; }
+.dw-error-box, .dw-notice { margin: 0 0 8px; padding: 8px 10px; border-radius: 8px; font-size: 11.5px; line-height: 1.6; }
+.dw-error-box { border: 1px solid var(--rose); background: var(--rose-dim); color: var(--rose); }
+.dw-notice { border: 1px solid rgba(84,240,184,.35); background: var(--green-dim); color: var(--mint); }
+.dw-summary-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin-bottom: 12px; }
+.dw-summary-grid article { padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--nf-control-bg); display: grid; gap: 2px; }
+.dw-summary-grid span { color: var(--muted); font-size: 10.5px; }
+.dw-summary-grid b { color: var(--text); font: 600 15px/1.3 var(--mono); }
+.dw-summary-grid small { color: var(--muted); font-size: 10px; }
+.dw-section { margin-top: 12px; }
+.dw-section-head { display: flex; justify-content: space-between; gap: 10px; align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
+.dw-section-head h3 { margin: 0; color: var(--text); font-size: 14px; }
+.dw-section-head > span { color: var(--muted); font-size: 11px; }
+.dw-table-wrap { overflow-x: auto; max-width: 100%; border: 1px solid var(--line); border-radius: 9px; }
+.dw-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+.dw-table th { text-align: left; color: var(--muted); font-weight: 600; padding: 7px 8px; border-bottom: 1px solid var(--line); white-space: nowrap; background: rgba(7,10,16,.35); }
+.dw-table td { padding: 7px 8px; border-bottom: 1px dashed var(--line); vertical-align: top; color: var(--text-2); }
+.dw-table td strong { display: block; font-size: 11.5px; color: var(--text); }
+.dw-table td small { display: block; color: var(--muted); font-size: 10px; margin-top: 2px; }
+.dw-table input, .dw-table select { width: 100%; min-width: 84px; min-height: 28px; padding: 3px 6px; border: 1px solid var(--line); border-radius: 6px; background: var(--nf-control-bg); color: var(--text); font: 10.5px var(--font); }
+.dw-table input[data-dw-field="credential_ref"] { min-width: 150px; }
+.dw-type { display: inline-block; padding: 1px 5px; margin-right: 4px; border: 1px solid var(--line); border-radius: 4px; color: var(--muted); font: 9px var(--mono); }
+.dw-type--link { color: var(--purple); border-color: rgba(167,123,255,.35); }
+.dw-type--device { color: var(--mint); border-color: rgba(84,240,184,.3); }
+.dw-status { display: inline-block; margin: 0 4px 3px 0; padding: 1px 5px; border: 1px solid var(--line); border-radius: 999px; font: 9px var(--mono); color: var(--muted); }
+.dw-status--pass { color: var(--mint); border-color: rgba(84,240,184,.4); }
+.dw-status--fail { color: var(--rose); border-color: rgba(255,127,148,.4); }
+.dw-empty-cell { text-align: center !important; color: var(--muted) !important; padding: 16px !important; }
+.dw-error { color: var(--rose) !important; }
+@media (max-width: 900px) { .dw-summary-grid { grid-template-columns: 1fr; } .dw-panel { padding: 12px; margin-inline: 8px; } }
+.dw-version-row { display: flex; align-items: flex-end; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px; background: var(--nf-control-bg); }
+.dw-version-row label { display: grid; gap: 4px; color: var(--muted); font-size: 10.5px; min-width: 280px; flex: 1 1 320px; }
+.dw-version-row select { min-height: 32px; padding: 4px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-solid); color: var(--text); font: 11px var(--font); width: 100%; }
+.dw-version-row small { color: var(--muted); font-size: 10.5px; line-height: 1.5; flex: 1 1 260px; }
+.dw-impl-section { border-top: 1px dashed var(--line); padding-top: 12px; }
+.dw-impl-import { margin: 8px 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--nf-control-bg); }
+.dw-impl-import summary { cursor: pointer; color: var(--text-2); font-size: 11px; }
+.dw-impl-import-body { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.dw-impl-issues { margin: 8px 0 0; padding-left: 18px; color: var(--rose); font-size: 11px; line-height: 1.6; }
+.dw-dialog { width: min(920px, calc(100vw - 24px)); max-height: 88vh; overflow: auto; border: 1px solid var(--line-strong); border-radius: 12px; background: var(--panel-solid); color: var(--text); padding: 0; }
+.dw-dialog::backdrop { background: rgba(0,0,0,.62); }
+.dw-dialog-head { display: flex; justify-content: space-between; gap: 10px; align-items: flex-start; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+.dw-dialog-head h3 { margin: 3px 0 2px; font-size: 15px; color: var(--text); }
+.dw-dialog-head p { margin: 0; color: var(--muted); font-size: 11px; }
+.dw-impl-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; padding: 14px 16px; }
+.dw-impl-form-grid label { display: grid; gap: 4px; color: var(--muted); font-size: 10.5px; }
+.dw-impl-form-grid label.wide { grid-column: 1 / -1; }
+.dw-impl-form-grid input, .dw-impl-form-grid select, .dw-impl-form-grid textarea { width: 100%; min-height: 30px; padding: 4px 7px; border: 1px solid var(--line); border-radius: 7px; background: var(--nf-control-bg); color: var(--text); font: 11px var(--font); }
+.dw-dialog-actions { display: flex; justify-content: space-between; gap: 10px; align-items: center; flex-wrap: wrap; padding: 10px 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 10.5px; }
+@media (max-width: 700px) { .dw-impl-form-grid { grid-template-columns: 1fr; } }

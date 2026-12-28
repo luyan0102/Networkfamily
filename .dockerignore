@@ -1,0 +1,10 @@
+.git
+**/.env
+**/__pycache__/
+**/.pytest_cache/
+**/.DS_Store
+**/dev.db
+**/uploads/
+/artifacts/
+/prototypes/
+/data/

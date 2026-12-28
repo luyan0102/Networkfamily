@@ -1,0 +1,39 @@
+{
+  "schema": "aolani.data-hall/v1",
+  "schemaVersion": 1,
+  "metadata": {
+    "version": 1,
+    "surveyBy": "实际数据提供者",
+    "surveyDate": "YYYY-MM-DD"
+  },
+  "identity": {
+    "name": "实际机房名称",
+    "site": "站点 / 园区名称",
+    "hallId": "本项目中机房代号"
+  },
+  "space": {
+    "widthMm": 18000,
+    "depthMm": 41000,
+    "aisleMm": 1500,
+    "maxRacksPerRow": 16
+  },
+  "rack": {
+    "ru": 42,
+    "widthMm": 600,
+    "depthMm": 1200
+  },
+  "rows": [
+    {"id": "1", "label": "Row 1", "maxRacks": 16, "zone": "Compute / networking", "status": "available"}
+  ],
+  "utilities": {
+    "itPowerMw": 25,
+    "coolingMw": 25,
+    "redundancy": "actual facility conditions",
+    "notes": "容量、供电路径及冷却条件记录"
+  },
+  "evidence": {
+    "source": "site-survey",
+    "confirmedBy": "实际确认人",
+    "note": "现场测量记录/审核文件编号（可只写名称）"
+  }
+}

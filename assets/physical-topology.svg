@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 1110" width="1240" height="1110"><style>.pt-canvas-bg{fill:#080f1c}.pt-link-line{fill:none;stroke:#5eeab9;stroke-width:2;opacity:.65}.pt-link-hit{fill:none;stroke:transparent;stroke-width:15}.pt-link.readonly .pt-link-line{stroke:#687790;stroke-width:1.1;opacity:.55}.pt-link.mgmt .pt-link-line{stroke:#e2ae6d;stroke-width:1;stroke-dasharray:5 4;opacity:.4}.pt-link-label{fill:#9eeed2;font:11px monospace}.pt-arrow-fill{fill:#5eeab9}.pt-arrow-fill.readonly{fill:#687790}.pt-arrow-fill.mgmt{fill:#e2ae6d}.pt-node-box{fill:#111c2d;stroke:#6884af;stroke-width:1.15}.pt-node.editable .pt-node-box{stroke:#59e9ba}.pt-node.selected .pt-node-box{stroke:#a581ff;stroke-width:2}.pt-link.selected .pt-link-line{stroke:#a581ff;stroke-width:3}.pt-node-title{fill:#e5eefb;font:600 12px sans-serif}.pt-node-model{fill:#6bf0c4;font:700 17px monospace}.pt-node-model.endpoint{fill:#c1ccdd;font:600 14px sans-serif}.pt-node-qty{fill:#a581ff;font:700 17px monospace}.pt-node-qty tspan{font-size:9px}.pt-node-port,.pt-node-mgmt{fill:#b4c5dc;font:9px monospace}.pt-node-mgmt{fill:#d8b277}.pt-edit-pencil{fill:none;stroke:#5eeab9;stroke-width:1.5}.pt-area-labels text{font:600 11px monospace;fill:#5eeab9;letter-spacing:1.5px}.pt-section-line{fill:none;stroke:#2a3d59;stroke-width:1;stroke-dasharray:4 8}</style><defs><marker id="pt-arrow-compute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" class="pt-arrow-fill compute"></path></marker><marker id="pt-arrow-spectrum" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" class="pt-arrow-fill spectrum"></path></marker><marker id="pt-arrow-oob" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" class="pt-arrow-fill oob"></path></marker><marker id="pt-arrow-mgmt" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" class="pt-arrow-fill mgmt"></path></marker><marker id="pt-arrow-readonly" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0 10 5 0 10z" class="pt-arrow-fill readonly"></path></marker></defs>
+      <rect width="1240" height="1110" class="pt-canvas-bg"></rect>
+      <g class="pt-area-labels"><text x="28" y="21">COMPUTE FABRIC · 计算网络</text><text x="28" y="366">CONVERGED · 融合 Ethernet</text><text x="28" y="802">OUT-OF-BAND · 管理网络（独立管理口）</text></g>
+      <path d="M22 350h1160M22 786h1160" class="pt-section-line"></path>
+      <g><g class="pt-link readonly " data-link-id="rack-leaf" tabindex="0" role="button" aria-label="Tray → Leaf（RA Table 4） 63 links">
+        <path class="pt-link-hit" d="M760,288 C886,288 334,343 460,343"></path>
+        <path class="pt-link-line" d="M760,288 C886,288 334,343 460,343" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link compute selected" data-link-id="leaf-spine" tabindex="0" role="button" aria-label="Leaf → Spine（RA Table 4） 50 links">
+        <path class="pt-link-hit" d="M460,343 C614.56,343 -62.56,288 92,288"></path>
+        <path class="pt-link-line" d="M460,343 C614.56,343 -62.56,288 92,288" marker-end="url(#pt-arrow-compute)"></path>
+        <text class="pt-link-label compute" x="276" y="307.5" text-anchor="middle">50×400G · 2×400G</text>
+      </g><g class="pt-link readonly " data-link-id="gpu-ci-leaf" tabindex="0" role="button" aria-label="BF3 → CI Leaf（RA Table 7） 63 links">
+        <path class="pt-link-hit" d="M760,288 C909.1,288 255.9,488 405,488"></path>
+        <path class="pt-link-line" d="M760,288 C909.1,288 255.9,488 405,488" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="ci-leaf-spine" tabindex="0" role="button" aria-label="CI Leaf → Spine（RA Table 7） 16 links">
+        <path class="pt-link-hit" d="M405,488 C536.46,488 -39.46000000000001,488 92,488"></path>
+        <path class="pt-link-line" d="M405,488 C536.46,488 -39.46000000000001,488 92,488" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="hps-to-leaf" tabindex="0" role="button" aria-label="HPS → Leaf（推导：按实际 HPS 服务器数） 16 links">
+        <path class="pt-link-hit" d="M995,488 C1118.9,488 576.1,488 700,488"></path>
+        <path class="pt-link-line" d="M995,488 C1118.9,488 576.1,488 700,488" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="hps-spine" tabindex="0" role="button" aria-label="HPS Leaf → Spine（推导） 64 links">
+        <path class="pt-link-hit" d="M700,488 C955.36,488 -163.35999999999999,488 92,488"></path>
+        <path class="pt-link-line" d="M700,488 C955.36,488 -163.35999999999999,488 92,488" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="app-control" tabindex="0" role="button" aria-label="普通服务器 → Control（推导：按实际服务器数） 16 links">
+        <path class="pt-link-hit" d="M700,718 C823.9,718 281.1,718 405,718"></path>
+        <path class="pt-link-line" d="M700,718 C823.9,718 281.1,718 405,718" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="control-spine" tabindex="0" role="button" aria-label="Control → Spine（推导） 4 links">
+        <path class="pt-link-hit" d="M405,718 C536.46,718 -39.46000000000001,488 92,488"></path>
+        <path class="pt-link-line" d="M405,718 C536.46,718 -39.46000000000001,488 92,488" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="ci-border-lease" tabindex="0" role="button" aria-label="6.4T Border（项目假设：NCP 外部选型） 16 links">
+        <path class="pt-link-hit" d="M306,488 C685.26,488 829.74,623 1209,623"></path>
+        <path class="pt-link-line" d="M306,488 C685.26,488 829.74,623 1209,623" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="ci-border-internet" tabindex="0" role="button" aria-label="6.4T Border（项目假设：NCP 外部选型） 16 links">
+        <path class="pt-link-hit" d="M306,488 C685.26,488 829.74,783 1209,783"></path>
+        <path class="pt-link-line" d="M306,488 C685.26,488 829.74,783 1209,783" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="oob-spine-core" tabindex="0" role="button" aria-label="OOB Spine → Core（RA Figure 22 / Appendix F） 2 links">
+        <path class="pt-link-hit" d="M405,928 C536.46,928 -39.46000000000001,928 92,928"></path>
+        <path class="pt-link-line" d="M405,928 C536.46,928 -39.46000000000001,928 92,928" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="oob-tor-spine" tabindex="0" role="button" aria-label="机架 TOR → Spine（推导：短距 DAC 规划） 2 links">
+        <path class="pt-link-hit" d="M700,928 C823.9,928 281.1,928 405,928"></path>
+        <path class="pt-link-line" d="M700,928 C823.9,928 281.1,928 405,928" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="oob-eor-spine" tabindex="0" role="button" aria-label="行末 → Spine（RA 7 leaf + 2 spine/HAC） 2 links">
+        <path class="pt-link-hit" d="M995,928 C1242.8,928 157.20000000000002,928 405,928"></path>
+        <path class="pt-link-line" d="M995,928 C1242.8,928 157.20000000000002,928 405,928" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="oob-other-core" tabindex="0" role="button" aria-label="Core Pod OOB（RA Figure 22） 2 links">
+        <path class="pt-link-hit" d="M700,1068 C955.36,1068 -163.35999999999999,928 92,928"></path>
+        <path class="pt-link-line" d="M700,1068 C955.36,1068 -163.35999999999999,928 92,928" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="oob-core-border" tabindex="0" role="button" aria-label="OOB Core → Border（RA Figure 22） 2 links">
+        <path class="pt-link-hit" d="M92,928 C132,928 52,1068 92,1068"></path>
+        <path class="pt-link-line" d="M92,928 C132,928 52,1068 92,1068" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="oob-for-oob-firewall" tabindex="0" role="button" aria-label="OOB for OOB → Firewall（项目假设） 2 links">
+        <path class="pt-link-hit" d="M619,1068 C860.5,1068 952.5,623 1194,623"></path>
+        <path class="pt-link-line" d="M619,1068 C860.5,1068 952.5,623 1194,623" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="border-fw-1" tabindex="0" role="button" aria-label="旁挂 1:1 · 不占交换笼位 1 links">
+        <path class="pt-link-hit" d="M995,783 C1035,783 940,623 980,623"></path>
+        <path class="pt-link-line" d="M995,783 C1035,783 940,623 980,623" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link readonly " data-link-id="border-fw-2" tabindex="0" role="button" aria-label="旁挂 1:1 · 不占交换笼位 1 links">
+        <path class="pt-link-hit" d="M995,783 C1035,783 940,783 980,783"></path>
+        <path class="pt-link-line" d="M995,783 C1035,783 940,783 980,783" marker-end="url(#pt-arrow-readonly)"></path>
+        
+      </g><g class="pt-link mgmt " data-link-id="mgmt-compute-spine" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M92,288 C132,288 52,928 92,928"></path>
+        <path class="pt-link-line" d="M92,288 C132,288 52,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="92" y="600" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-compute-leaf" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M460,343 C614.56,343 -62.56,928 92,928"></path>
+        <path class="pt-link-line" d="M460,343 C614.56,343 -62.56,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="276" y="627.5" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-ci-spine" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M92,488 C132,488 52,928 92,928"></path>
+        <path class="pt-link-line" d="M92,488 C132,488 52,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="92" y="700" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-ci-leaf" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M405,488 C536.46,488 -39.46000000000001,928 92,928"></path>
+        <path class="pt-link-line" d="M405,488 C536.46,488 -39.46000000000001,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="248.5" y="700" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-hps-leaf" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M700,488 C955.36,488 -163.35999999999999,928 92,928"></path>
+        <path class="pt-link-line" d="M700,488 C955.36,488 -163.35999999999999,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="396" y="700" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-control-leaf" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M405,718 C536.46,718 -39.46000000000001,928 92,928"></path>
+        <path class="pt-link-line" d="M405,718 C536.46,718 -39.46000000000001,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="248.5" y="815" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-oob-core" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M92,928 C132,928 52,928 92,928"></path>
+        <path class="pt-link-line" d="M92,928 C132,928 52,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="92" y="920" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-oob-spine" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M405,928 C536.46,928 -39.46000000000001,928 92,928"></path>
+        <path class="pt-link-line" d="M405,928 C536.46,928 -39.46000000000001,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="248.5" y="920" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-oob-tor" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M700,928 C955.36,928 -163.35999999999999,928 92,928"></path>
+        <path class="pt-link-line" d="M700,928 C955.36,928 -163.35999999999999,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="396" y="920" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-oob-eor" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M995,928 C1374.26,928 -287.26,928 92,928"></path>
+        <path class="pt-link-line" d="M995,928 C1374.26,928 -287.26,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="543.5" y="920" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-oob-other-spine" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M700,1068 C955.36,1068 -163.35999999999999,928 92,928"></path>
+        <path class="pt-link-line" d="M700,1068 C955.36,1068 -163.35999999999999,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="396" y="990" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-oob-border" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M92,1068 C132,1068 52,928 92,928"></path>
+        <path class="pt-link-line" d="M92,1068 C132,1068 52,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="92" y="990" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-oob-for-oob" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M405,1068 C536.46,1068 -39.46000000000001,928 92,928"></path>
+        <path class="pt-link-line" d="M405,1068 C536.46,1068 -39.46000000000001,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="248.5" y="990" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-border-lease" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M995,623 C1374.26,623 -287.26,928 92,928"></path>
+        <path class="pt-link-line" d="M995,623 C1374.26,623 -287.26,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="543.5" y="767.5" text-anchor="middle">1×1G</text>
+      </g><g class="pt-link mgmt " data-link-id="mgmt-border-internet" tabindex="0" role="button" aria-label="独立 OOB 管理口 1 links">
+        <path class="pt-link-hit" d="M995,783 C1374.26,783 -287.26,928 92,928"></path>
+        <path class="pt-link-line" d="M995,783 C1374.26,783 -287.26,928 92,928" marker-end="url(#pt-arrow-mgmt)"></path>
+        <text class="pt-link-label mgmt" x="543.5" y="847.5" text-anchor="middle">1×1G</text>
+      </g></g><g><g class="pt-node editable " transform="translate(92 235)" data-node-id="compute-spine" tabindex="0" role="button" aria-label="计算 Spine SN5610 128台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">计算 Spine</text>
+        <text x="14" y="47" class="pt-node-model">SN5610</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">128<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">64×800G OSFP</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        <path class="pt-edit-pencil" d="m188 85 5-5 6 6-5 5-6-6z"></path>
+      </g><g class="pt-node editable " transform="translate(460 290)" data-node-id="compute-leaf" tabindex="0" role="button" aria-label="计算 Leaf SN5600 272台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">计算 Leaf</text>
+        <text x="14" y="47" class="pt-node-model">SN5600</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">272<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">64×800G OSFP</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        <path class="pt-edit-pencil" d="m188 85 5-5 6 6-5 5-6-6z"></path>
+      </g><g class="pt-node readonly " transform="translate(760 235)" data-node-id="gpu-racks" tabindex="0" role="button" aria-label="GB300 NVL72 GB300NVL72 112台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">GB300 NVL72</text>
+        <text x="14" y="47" class="pt-node-model endpoint">GB300NVL72</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">112<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">RA endpoint</text>
+        <text x="14" y="90" class="pt-node-mgmt">72 GPU/SU · 72×800G → 144×400G per rack</text>
+        
+      </g><g class="pt-node readonly " transform="translate(92 435)" data-node-id="ci-spine" tabindex="0" role="button" aria-label="融合网 Spine / Core SN5610 16台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">融合网 Spine / Core</text>
+        <text x="14" y="47" class="pt-node-model">SN5610</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">16<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">64×800G OSFP</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly paired" transform="translate(405 435)" data-node-id="ci-leaf" tabindex="0" role="button" aria-label="CI Leaf SN5610 64台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">CI Leaf Pair</text>
+        <text x="14" y="47" class="pt-node-model">SN5610</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">32<tspan> 对</tspan></text>
+        <text x="14" y="69" class="pt-node-port">32组双Leaf · 64×800G OSFP</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly paired" transform="translate(700 435)" data-node-id="hps-leaf" tabindex="0" role="button" aria-label="HPS Leaf SN5610 8台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">HPS Leaf Pair</text>
+        <text x="14" y="47" class="pt-node-model">SN5610</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">4<tspan> 对</tspan></text>
+        <text x="14" y="69" class="pt-node-port">4组双Leaf · 64×800G OSFP</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly " transform="translate(995 435)" data-node-id="hps-servers" tabindex="0" role="button" aria-label="HPS 服务器 HPS 64台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">HPS 服务器</text>
+        <text x="14" y="47" class="pt-node-model endpoint">HPS</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">64<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">RA endpoint</text>
+        <text x="14" y="90" class="pt-node-mgmt">2×400G</text>
+        
+      </g><g class="pt-node readonly paired" transform="translate(405 665)" data-node-id="control-leaf" tabindex="0" role="button" aria-label="Control Leaf SN5610 4台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">Control Leaf Pair</text>
+        <text x="14" y="47" class="pt-node-model">SN5610</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">2<tspan> 对</tspan></text>
+        <text x="14" y="69" class="pt-node-port">2组双Leaf · 64×800G OSFP</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly " transform="translate(700 665)" data-node-id="app-servers" tabindex="0" role="button" aria-label="其他服务器 APP 64台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">其他服务器</text>
+        <text x="14" y="47" class="pt-node-model endpoint">APP</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">64<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">RA endpoint</text>
+        <text x="14" y="90" class="pt-node-mgmt">1 类端口形态</text>
+        
+      </g><g class="pt-node readonly " transform="translate(92 875)" data-node-id="oob-core" tabindex="0" role="button" aria-label="OOB Core (SN5610) SN5610 2台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">OOB Core (SN5610)</text>
+        <text x="14" y="47" class="pt-node-model">SN5610</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">2<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">64×800G OSFP</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly " transform="translate(405 875)" data-node-id="oob-spine" tabindex="0" role="button" aria-label="OOB Spines（每组/行） SN4700 16台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">OOB Spines（每组/行）</text>
+        <text x="14" y="47" class="pt-node-model">SN4700</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">16<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">32×400G QSFP-DD</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly " transform="translate(700 875)" data-node-id="oob-tor" tabindex="0" role="button" aria-label="SN2201_M（机架 TOR） SN2201 224台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">SN2201_M（机架 TOR）</text>
+        <text x="14" y="47" class="pt-node-model">SN2201</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">224<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">4×100G 上联；48×1G 接入</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly " transform="translate(995 875)" data-node-id="oob-eor" tabindex="0" role="button" aria-label="SN2201（行末 OOB） SN2201 56台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">SN2201（行末 OOB）</text>
+        <text x="14" y="47" class="pt-node-model">SN2201</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">56<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">4×100G 上联；48×1G 接入</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly " transform="translate(700 1015)" data-node-id="oob-other-spine" tabindex="0" role="button" aria-label="OOB Spines（Core Pod） SN4700 2台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">OOB Spines（Core Pod）</text>
+        <text x="14" y="47" class="pt-node-model">SN4700</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">2<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">32×400G QSFP-DD</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly " transform="translate(92 1015)" data-node-id="oob-border" tabindex="0" role="button" aria-label="OOB Border Leaf SN4700 2台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">OOB Border Leaf</text>
+        <text x="14" y="47" class="pt-node-model">SN4700</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">2<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">32×400G QSFP-DD</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly paired" transform="translate(405 1015)" data-node-id="oob-for-oob" tabindex="0" role="button" aria-label="OOB for OOB (SN4700) SN4700 2台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">OOB for OOB (SN4700) Pair</text>
+        <text x="14" y="47" class="pt-node-model">SN4700</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">1<tspan> 对</tspan></text>
+        <text x="14" y="69" class="pt-node-port">1组双Leaf · 32×400G QSFP-DD</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly " transform="translate(980 570)" data-node-id="fw-1" tabindex="0" role="button" aria-label="Firewall · 旁挂 #1 FORTINET-FW 1台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">Firewall · 旁挂 #1</text>
+        <text x="14" y="47" class="pt-node-model">FORTINET-FW</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">1<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">8×10G SFP+ + 8×1G RJ45</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly " transform="translate(980 730)" data-node-id="fw-2" tabindex="0" role="button" aria-label="Firewall · 旁挂 #2 FORTINET-FW 1台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">Firewall · 旁挂 #2</text>
+        <text x="14" y="47" class="pt-node-model">FORTINET-FW</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">1<tspan> 台</tspan></text>
+        <text x="14" y="69" class="pt-node-port">8×10G SFP+ + 8×1G RJ45</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly paired" transform="translate(995 570)" data-node-id="border-lease" tabindex="0" role="button" aria-label="Border Leaf · 专线 SN5610 2台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">Border Leaf · 专线 Pair</text>
+        <text x="14" y="47" class="pt-node-model">SN5610</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">1<tspan> 对</tspan></text>
+        <text x="14" y="69" class="pt-node-port">1组双Leaf · 64×800G OSFP</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g><g class="pt-node readonly paired" transform="translate(995 730)" data-node-id="border-internet" tabindex="0" role="button" aria-label="Border Leaf · 互联网 SN4700 2台，按 Enter 查看或编辑">
+        <rect width="214" height="106" rx="11" class="pt-node-box"></rect>
+        <text x="14" y="23" class="pt-node-title">Border Leaf · 互联网 Pair</text>
+        <text x="14" y="47" class="pt-node-model">SN4700</text>
+        <text x="198" y="30" text-anchor="end" class="pt-node-qty">1<tspan> 对</tspan></text>
+        <text x="14" y="69" class="pt-node-port">1组双Leaf · 32×400G QSFP-DD</text>
+        <text x="14" y="90" class="pt-node-mgmt">OOB 管理口 ×1</text>
+        
+      </g></g></svg>

@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+server/.venv/
+.pytest_cache/
+server/.pytest_cache/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+deploy/.env
+deploy/.env.*
+!deploy/.env.example
+deploy/.collector-env
+*.local
+
+# Runtime data
+server/uploads/
+data/
+*.log
+
+# Local tooling / scratch / internal work products
+node_modules/
+.DS_Store
+.codegraph
+.codegraph/
+.omo/
+.playwright-mcp/
+artifacts/
+research/
+prototypes/
+exchange/
+Source/
+*.db
+server/dev.db

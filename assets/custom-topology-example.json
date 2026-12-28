@@ -1,0 +1,97 @@
+{
+  "schema": "physical-topology-v1",
+  "mode": "custom",
+  "custom": true,
+  "sourceInput": {
+    "projectName": "自定义 Spine–Leaf 示例（非厂商采购型号）",
+    "includeOptics": true,
+    "includeCabling": true
+  },
+  "projectName": "自定义 Spine–Leaf 示例（非厂商采购型号）",
+  "models": {
+    "DEMO-32Q": {
+      "id": "DEMO-32Q",
+      "label": "ACME 32Q · 用户示例交换机",
+      "kind": "switch",
+      "data": { "count": 32, "nativeRate": 400, "interface": "OSFP", "text": "32×400G OSFP" },
+      "management": { "count": 1, "interface": "RJ45", "text": "1×OOB" },
+      "powerCords": 2,
+      "family": "custom",
+      "source": "用户自定义示例，不代表真实厂商部件"
+    },
+    "GENERIC-SERVER": {
+      "id": "GENERIC-SERVER",
+      "label": "通用服务器（双上联示例）",
+      "kind": "endpoint",
+      "data": { "count": 2, "nativeRate": 400, "interface": "OSFP", "text": "2×400G OSFP" },
+      "management": { "count": 1, "interface": "RJ45", "text": "1×BMC" },
+      "powerCords": 2,
+      "family": "custom",
+      "source": "用户自定义示例"
+    }
+  },
+  "media": {
+    "twin400_mpo": {
+      "id": "twin400_mpo",
+      "catalog": true,
+      "label": "800G OSFP · 2×400G + MPO",
+      "family": "spectrum",
+      "speed": 400,
+      "linksPerModule": 2,
+      "cagesPerLink": 0.5,
+      "moduleRatio": 0.5,
+      "module": "800G 双端口 OSFP（2×400G DR4）",
+      "description": "同一光学笼位可容纳 2×400G；两端分别向上取整。",
+      "supported": ["SN5610", "SN5600", "DEMO-32Q"],
+      "cables": ["MPO-8/APC SMF", "MPO-12/APC SMF"]
+    }
+  },
+  "nodes": [
+    { "id": "spine-a01", "label": "Spine-A01", "model": "DEMO-32Q", "qty": 1, "role": "spine", "x": 570, "y": 45 },
+    { "id": "leaf-a01", "label": "Leaf-A01", "model": "DEMO-32Q", "qty": 1, "role": "leaf", "x": 220, "y": 280 },
+    { "id": "leaf-b01", "label": "Leaf-B01", "model": "DEMO-32Q", "qty": 1, "role": "leaf", "x": 900, "y": 280 },
+    { "id": "server-01", "label": "Server-01", "model": "GENERIC-SERVER", "qty": 1, "role": "server", "x": 585, "y": 510 }
+  ],
+  "links": [
+    {
+      "id": "leaf-a-to-spine",
+      "source": "leaf-a01",
+      "target": "spine-a01",
+      "count": 8,
+      "countMode": "per-source",
+      "mediaId": "twin400_mpo",
+      "cable": "MPO-8/APC SMF",
+      "kind": "data"
+    },
+    {
+      "id": "leaf-b-to-spine",
+      "source": "leaf-b01",
+      "target": "spine-a01",
+      "count": 8,
+      "countMode": "per-source",
+      "mediaId": "twin400_mpo",
+      "cable": "MPO-8/APC SMF",
+      "kind": "data"
+    },
+    {
+      "id": "server-to-leaf-a",
+      "source": "server-01",
+      "target": "leaf-a01",
+      "count": 2,
+      "countMode": "per-source",
+      "mediaId": "twin400_mpo",
+      "cable": "MPO-8/APC SMF",
+      "kind": "data"
+    },
+    {
+      "id": "server-to-leaf-b",
+      "source": "server-01",
+      "target": "leaf-b01",
+      "count": 2,
+      "countMode": "per-source",
+      "mediaId": "twin400_mpo",
+      "cable": "MPO-8/APC SMF",
+      "kind": "data"
+    }
+  ]
+}

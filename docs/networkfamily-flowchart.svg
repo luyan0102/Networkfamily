@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 2110" width="1800" height="2110" role="img" aria-label="NetworkFamily 四阶段总览流程图">
+<defs>
+  <style><![CDATA[
+    .bg { fill: #070a10; }
+    .grid { stroke: rgba(174,197,230,.045); stroke-width: 1; }
+    .lane { fill: rgba(13,18,27,.52); stroke: rgba(174,197,230,.12); stroke-width: 1; }
+    .lane-local { fill: rgba(84,240,184,.035); stroke: rgba(84,240,184,.16); stroke-width: 1; }
+    .lane-cloud { fill: rgba(167,123,255,.045); stroke: rgba(167,123,255,.18); stroke-width: 1; }
+    .lane-title { fill: #c9d4e6; font: 700 15px "PingFang SC","Microsoft YaHei",sans-serif; letter-spacing: .04em; }
+    .lane-sub { fill: #9aa9be; font: 11px "SF Mono",Menlo,Consolas,monospace; }
+    .box { stroke-width: 1.4; }
+    .box.local { fill: rgba(13,25,23,.92); stroke: #3bc99b; }
+    .box.cloud { fill: rgba(19,17,35,.93); stroke: #9a7bf0; }
+    .box.pending { fill: rgba(31,25,15,.92); stroke: #c89a54; stroke-dasharray: 5 4; }
+    .diamond { fill: rgba(30,25,15,.95); stroke: #ffc46b; stroke-width: 1.5; }
+    .terminal { fill: rgba(10,28,23,.96); stroke: #54f0b8; stroke-width: 1.6; }
+    .terminal.local-end { fill: rgba(15,21,31,.96); stroke: #8a99b2; }
+    .io-shape { fill: rgba(29,23,13,.92); stroke: #ffc46b; stroke-width: 1.25; }
+    .note-shape { fill: rgba(11,15,23,.86); stroke: rgba(174,197,230,.28); stroke-width: 1.1; stroke-dasharray: 6 4; }
+    .db-shape { fill: rgba(16,20,35,.94); stroke: #7f9cff; stroke-width: 1.4; }
+    .db-top { fill: rgba(29,36,62,.96); stroke: #7f9cff; stroke-width: 1.4; }
+    .edge { fill: none; stroke: #54f0b8; stroke-width: 2.0; stroke-linecap: round; stroke-linejoin: round; }
+    .edge.purple { stroke: #a77bff; }
+    .edge.amber { stroke: #ffc46b; stroke-width: 1.4; }
+    .edge.gray { stroke: #7d8ca3; stroke-width: 1.25; }
+    .edge.dashed { stroke-dasharray: 5 5; }
+    .edge-label { fill: #a9b8cf; font: 10.5px "SF Mono",Menlo,Consolas,monospace; paint-order: stroke; stroke: #070a10; stroke-width: 4px; stroke-linejoin: round; }
+    .edge-label.purple { fill: #c7b2ff; }
+    .edge-label.amber { fill: #ffd28f; }
+    .edge-label.gray { fill: #9aa9be; }
+
+    .fo-content { font-family: "PingFang SC","Microsoft YaHei","SF Pro Display",-apple-system,sans-serif; color: #eef3fb; }
+    .fo-content b { display: block; font-size: 14px; line-height: 1.35; font-weight: 650; letter-spacing: -.01em; }
+    .fo-content p { margin: 4px 0 0; color: #b3c0d6; font-size: 11.5px; line-height: 1.52; font-weight: 400; }
+    .fo-content .step { float: left; margin: 1px 7px 0 0; padding: 1px 5px; border-radius: 4px; font: 600 9.5px/1.35 "SF Mono",Menlo,Consolas,monospace; background: rgba(84,240,184,.12); color: #54f0b8; border: 1px solid rgba(84,240,184,.24); }
+    .tag-cloud .step { background: rgba(167,123,255,.12); color: #c7b2ff; border-color: rgba(167,123,255,.3); }
+    .tag-pending .step { background: rgba(255,196,107,.12); color: #ffd28f; border-color: rgba(255,196,107,.3); }
+
+    .decision-content { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .decision-content b { font-size: 12.5px; line-height: 1.35; font-weight: 650; }
+    .decision-content p { margin-top: 2px; font-size: 10px; line-height: 1.35; color: #d4bd98; }
+
+    .terminal-content { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .terminal-content b { font-size: 13px; line-height: 1.3; }
+    .terminal-content p { margin-top: 1px; font-size: 10px; line-height: 1.3; color: #9fb0c9; }
+
+    .io-content b { font-size: 12.5px; line-height: 1.3; color: #ffe1b3; }
+    .io-content p { margin-top: 3px; color: #d8b98e; font-size: 10.5px; line-height: 1.42; }
+
+    .note-content b { font-size: 12.5px; color: #e8eef9; }
+    .note-content ul { margin: 5px 0 0; padding: 0 0 0 14px; color: #aebbd0; font-size: 10.8px; line-height: 1.58; }
+    .note-content li { margin: 2px 0; }
+    .note-content li::marker { color: #ffc46b; }
+
+    .db-content b { font-size: 12.5px; color: #dfe8ff; }
+    .db-content p { margin-top: 4px; color: #aab7d2; font-size: 10.6px; line-height: 1.55; }
+    .phase-box { fill: rgba(11,17,25,.94); stroke-width: 1.3; }
+    .phase-box.p1 { stroke: #3bc99b; }
+    .phase-box.p2 { stroke: #9a7bf0; }
+    .phase-box.p3 { stroke: #5ad7ff; }
+    .phase-pending { fill: rgba(29,23,13,.88); stroke: #ffc46b; stroke-width: 1.1; stroke-dasharray: 5 4; }
+  ]]></style>
+  <marker id="arrow-mint" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#54f0b8"/></marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#a77bff"/></marker>
+  <marker id="arrow-amber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#ffc46b"/></marker>
+  <marker id="arrow-gray" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M 0 1 L 9 5 L 0 9 z" fill="#8a99b2"/></marker>
+</defs>
+<rect class="bg" x="0" y="0" width="1800" height="2110"/><line class="grid" x1="0" y1="0" x2="0" y2="2110"/><line class="grid" x1="40" y1="0" x2="40" y2="2110"/><line class="grid" x1="80" y1="0" x2="80" y2="2110"/><line class="grid" x1="120" y1="0" x2="120" y2="2110"/><line class="grid" x1="160" y1="0" x2="160" y2="2110"/><line class="grid" x1="200" y1="0" x2="200" y2="2110"/><line class="grid" x1="240" y1="0" x2="240" y2="2110"/><line class="grid" x1="280" y1="0" x2="280" y2="2110"/><line class="grid" x1="320" y1="0" x2="320" y2="2110"/><line class="grid" x1="360" y1="0" x2="360" y2="2110"/><line class="grid" x1="400" y1="0" x2="400" y2="2110"/><line class="grid" x1="440" y1="0" x2="440" y2="2110"/><line class="grid" x1="480" y1="0" x2="480" y2="2110"/><line class="grid" x1="520" y1="0" x2="520" y2="2110"/><line class="grid" x1="560" y1="0" x2="560" y2="2110"/><line class="grid" x1="600" y1="0" x2="600" y2="2110"/><line class="grid" x1="640" y1="0" x2="640" y2="2110"/><line class="grid" x1="680" y1="0" x2="680" y2="2110"/><line class="grid" x1="720" y1="0" x2="720" y2="2110"/><line class="grid" x1="760" y1="0" x2="760" y2="2110"/><line class="grid" x1="800" y1="0" x2="800" y2="2110"/><line class="grid" x1="840" y1="0" x2="840" y2="2110"/><line class="grid" x1="880" y1="0" x2="880" y2="2110"/><line class="grid" x1="920" y1="0" x2="920" y2="2110"/><line class="grid" x1="960" y1="0" x2="960" y2="2110"/><line class="grid" x1="1000" y1="0" x2="1000" y2="2110"/><line class="grid" x1="1040" y1="0" x2="1040" y2="2110"/><line class="grid" x1="1080" y1="0" x2="1080" y2="2110"/><line class="grid" x1="1120" y1="0" x2="1120" y2="2110"/><line class="grid" x1="1160" y1="0" x2="1160" y2="2110"/><line class="grid" x1="1200" y1="0" x2="1200" y2="2110"/><line class="grid" x1="1240" y1="0" x2="1240" y2="2110"/><line class="grid" x1="1280" y1="0" x2="1280" y2="2110"/><line class="grid" x1="1320" y1="0" x2="1320" y2="2110"/><line class="grid" x1="1360" y1="0" x2="1360" y2="2110"/><line class="grid" x1="1400" y1="0" x2="1400" y2="2110"/><line class="grid" x1="1440" y1="0" x2="1440" y2="2110"/><line class="grid" x1="1480" y1="0" x2="1480" y2="2110"/><line class="grid" x1="1520" y1="0" x2="1520" y2="2110"/><line class="grid" x1="1560" y1="0" x2="1560" y2="2110"/><line class="grid" x1="1600" y1="0" x2="1600" y2="2110"/><line class="grid" x1="1640" y1="0" x2="1640" y2="2110"/><line class="grid" x1="1680" y1="0" x2="1680" y2="2110"/><line class="grid" x1="1720" y1="0" x2="1720" y2="2110"/><line class="grid" x1="1760" y1="0" x2="1760" y2="2110"/><line class="grid" x1="0" y1="0" x2="1800" y2="0"/><line class="grid" x1="0" y1="40" x2="1800" y2="40"/><line class="grid" x1="0" y1="80" x2="1800" y2="80"/><line class="grid" x1="0" y1="120" x2="1800" y2="120"/><line class="grid" x1="0" y1="160" x2="1800" y2="160"/><line class="grid" x1="0" y1="200" x2="1800" y2="200"/><line class="grid" x1="0" y1="240" x2="1800" y2="240"/><line class="grid" x1="0" y1="280" x2="1800" y2="280"/><line class="grid" x1="0" y1="320" x2="1800" y2="320"/><line class="grid" x1="0" y1="360" x2="1800" y2="360"/><line class="grid" x1="0" y1="400" x2="1800" y2="400"/><line class="grid" x1="0" y1="440" x2="1800" y2="440"/><line class="grid" x1="0" y1="480" x2="1800" y2="480"/><line class="grid" x1="0" y1="520" x2="1800" y2="520"/><line class="grid" x1="0" y1="560" x2="1800" y2="560"/><line class="grid" x1="0" y1="600" x2="1800" y2="600"/><line class="grid" x1="0" y1="640" x2="1800" y2="640"/><line class="grid" x1="0" y1="680" x2="1800" y2="680"/><line class="grid" x1="0" y1="720" x2="1800" y2="720"/><line class="grid" x1="0" y1="760" x2="1800" y2="760"/><line class="grid" x1="0" y1="800" x2="1800" y2="800"/><line class="grid" x1="0" y1="840" x2="1800" y2="840"/><line class="grid" x1="0" y1="880" x2="1800" y2="880"/><line class="grid" x1="0" y1="920" x2="1800" y2="920"/><line class="grid" x1="0" y1="960" x2="1800" y2="960"/><line class="grid" x1="0" y1="1000" x2="1800" y2="1000"/><line class="grid" x1="0" y1="1040" x2="1800" y2="1040"/><line class="grid" x1="0" y1="1080" x2="1800" y2="1080"/><line class="grid" x1="0" y1="1120" x2="1800" y2="1120"/><line class="grid" x1="0" y1="1160" x2="1800" y2="1160"/><line class="grid" x1="0" y1="1200" x2="1800" y2="1200"/><line class="grid" x1="0" y1="1240" x2="1800" y2="1240"/><line class="grid" x1="0" y1="1280" x2="1800" y2="1280"/><line class="grid" x1="0" y1="1320" x2="1800" y2="1320"/><line class="grid" x1="0" y1="1360" x2="1800" y2="1360"/><line class="grid" x1="0" y1="1400" x2="1800" y2="1400"/><line class="grid" x1="0" y1="1440" x2="1800" y2="1440"/><line class="grid" x1="0" y1="1480" x2="1800" y2="1480"/><line class="grid" x1="0" y1="1520" x2="1800" y2="1520"/><line class="grid" x1="0" y1="1560" x2="1800" y2="1560"/><line class="grid" x1="0" y1="1600" x2="1800" y2="1600"/><line class="grid" x1="0" y1="1640" x2="1800" y2="1640"/><line class="grid" x1="0" y1="1680" x2="1800" y2="1680"/><line class="grid" x1="0" y1="1720" x2="1800" y2="1720"/><line class="grid" x1="0" y1="1760" x2="1800" y2="1760"/><line class="grid" x1="0" y1="1800" x2="1800" y2="1800"/><line class="grid" x1="0" y1="1840" x2="1800" y2="1840"/><line class="grid" x1="0" y1="1880" x2="1800" y2="1880"/><line class="grid" x1="0" y1="1920" x2="1800" y2="1920"/><line class="grid" x1="0" y1="1960" x2="1800" y2="1960"/><line class="grid" x1="0" y1="2000" x2="1800" y2="2000"/><line class="grid" x1="0" y1="2040" x2="1800" y2="2040"/><line class="grid" x1="0" y1="2080" x2="1800" y2="2080"/><rect x="23" y="132" width="424" height="1885" rx="12" fill="rgba(13,24,23,.42)" stroke="rgba(59,201,155,.26)" stroke-width="1"/><rect x="37" y="40" width="400" height="76" rx="11" fill="rgba(11,17,25,.96)" stroke="rgba(59,201,155,.26)" stroke-width="1.4"/><foreignObject x="51" y="47" width="372" height="62"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content"><b style="font-size:15px;color:#54f0b8">PART 1 · Bom测算</b><p style="margin-top:4px;color:#b9c6db;font-size:10.5px">仅管理员 admin</p></div></foreignObject><rect x="465" y="132" width="424" height="1885" rx="12" fill="rgba(13,24,23,.42)" stroke="rgba(59,201,155,.26)" stroke-width="1"/><rect x="479" y="40" width="400" height="76" rx="11" fill="rgba(11,17,25,.96)" stroke="rgba(59,201,155,.26)" stroke-width="1.4"/><foreignObject x="493" y="47" width="372" height="62"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content"><b style="font-size:15px;color:#54f0b8">PART 2 · 设计规划</b><p style="margin-top:4px;color:#b9c6db;font-size:10.5px">仅管理员 admin</p></div></foreignObject><rect x="907" y="132" width="424" height="1885" rx="12" fill="rgba(19,17,35,.48)" stroke="rgba(154,123,240,.28)" stroke-width="1"/><rect x="921" y="40" width="400" height="76" rx="11" fill="rgba(11,17,25,.96)" stroke="rgba(154,123,240,.28)" stroke-width="1.4"/><foreignObject x="935" y="47" width="372" height="62"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content"><b style="font-size:15px;color:#c7b2ff">PART 3 · 实施交付</b><p style="margin-top:4px;color:#b9c6db;font-size:10.5px">独立实施交付权限 · 默认不授予、角色/用户级按需授予 · 管理员最终入运维</p></div></foreignObject><rect x="1349" y="132" width="424" height="1885" rx="12" fill="rgba(8,25,34,.48)" stroke="rgba(90,215,255,.26)" stroke-width="1"/><rect x="1363" y="40" width="400" height="76" rx="11" fill="rgba(11,17,25,.96)" stroke="rgba(90,215,255,.26)" stroke-width="1.4"/><foreignObject x="1377" y="47" width="372" height="62"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content"><b style="font-size:15px;color:#8fe4ff">PART 4 · 项目运维</b><p style="margin-top:4px;color:#b9c6db;font-size:10.5px">默认所有登录用户 · 可操作告警</p></div></foreignObject><path class="edge" d="M 437 78 L 479 78" marker-end="url(#arrow-mint)"/><path class="edge purple" d="M 879 78 L 921 78" marker-end="url(#arrow-purple)"/><path class="edge purple" d="M 1321 78 L 1363 78" marker-end="url(#arrow-purple)"/><g id="a1">
+      <rect class="box local" x="57" y="150" width="400" height="105" rx="10"/>
+      <foreignObject x="71" y="158" width="372" height="89"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-local"><em class="step">01</em><b>01 BOM Studio 输入组 01–06</b><p>项目/平台 GB300·B300 · 规模（机柜/HGX节点）· 网络 RoCE/IB/自定义 · HPS/普通服务器端口与数量 · Shuffle/BOM范围 · 人工/拓扑/自定义</p></div></foreignObject>
+    </g><path class="edge" d="M 237 255 L 237 275" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="282" y="269.0" text-anchor="middle">输入归一化</text><g id="a2">
+      <rect class="box cloud" x="57" y="275" width="400" height="90" rx="10"/>
+      <foreignObject x="71" y="283" width="372" height="74"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-cloud"><em class="step">02</em><b>架构引擎实时计算 → 参考 BOM</b><p>ArchitectureResult / revision · 架构拓扑 · BOM 分类/公式/统计 · 导出 CSV/XLSX/JSON</p></div></foreignObject>
+    </g><path class="edge purple" d="M 237 365 L 237 385" marker-end="url(#arrow-purple)"/><g id="dfreeze">
+      <polygon class="diamond" points="237,385.0 417.0,450 237,515.0 57.0,450"/>
+      <foreignObject x="125.4" y="407.1" width="223.2" height="85.8"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content decision-content"><b>是否冻结当前 BOMList？</b><p>Part1 决定：是→冻结；否→直接输出参考 BOM</p></div></foreignObject>
+    </g><path class="edge" d="M 237 515 L 237 550" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="282" y="536.5" text-anchor="middle">是：冻结</text><g id="a3">
+      <rect class="box local" x="57" y="550" width="400" height="105" rx="10"/>
+      <foreignObject x="71" y="558" width="372" height="89"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-local"><em class="step">03</em><b>冻结当前 BOMList（参考 BOM）</b><p>版本名 / 指纹 / 来源 / 架构 revision / BOM 明细 → 写入 localStorage；供 PART2 作为 BOM 来源之一</p></div></foreignObject>
+    </g><path class="edge" d="M 237 655 L 237 685" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="282" y="674.0" text-anchor="middle">冻结完成</text><g id="e1">
+      <rect class="terminal" x="37.0" y="687.0" width="400" height="46" rx="23.0"/>
+      <foreignObject x="55.0" y="693.0" width="364" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content terminal-content"><b>输出：冻结 BOM 或参考 BOM → PART2</b><p>BOM 来源之一；云端 BOMList 外部导入在 PART2 开始处理</p></div></foreignObject>
+    </g><path class="edge dashed" d="M 67 450 L 55.0 450.0 Q 45 450 45.0 460.0 L 45.0 704.0 Q 45 710 51.0 710.0 L 57 710" marker-end="url(#arrow-mint)"/><g id="in1">
+      <rect class="note-shape" x="57" y="760" width="400" height="175" rx="10"/>
+      <foreignObject x="71" y="770" width="372" height="155"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content note-content"><b>外部输入点</b><ul><li>设计参数表单（01–06 输入组）</li><li>物理拓扑 / 节点编辑 / 人工数量覆盖</li><li>自定义拓扑画布（设备/端口/介质/连接）</li><li>BOM 冻结名称（可选；如 客户-DC1-BOM-v1）</li></ul></div></foreignObject>
+    </g><g id="b1">
+      <rect class="box local" x="499" y="150" width="400" height="125" rx="10"/>
+      <foreignObject x="513" y="158" width="372" height="109"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-local"><em class="step">01</em><b>BOM 来源准备（PART2 开始）</b><p>PART1 冻结 / 未冻结参考 BOM · 云端 BOMList Excel 上传解析问答确认格式化 · BOM调整模板 · 布局新BOM → 多来源登记/选择本次 Rack 布局来源（冻结 BOM 仅来源之一）</p></div></foreignObject>
+    </g><path class="edge" d="M 679 275 L 679 293" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="724" y="288.0" text-anchor="middle">选择来源 + 录入机房</text><g id="b2">
+      <rect class="box local" x="499" y="293" width="400" height="90" rx="10"/>
+      <foreignObject x="513" y="301" width="372" height="74"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-local"><em class="step">02</em><b>Data Hall / 机房条件</b><p>身份 / 尺寸 / Rows(maxRacks) / 柜位 / U高 / 供电冷却 / 证据与确认 → 门禁通过</p></div></foreignObject>
+    </g><path class="edge" d="M 679 383 L 679 401" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="724" y="396.0" text-anchor="middle">推荐落位 / 调整</text><g id="b3">
+      <rect class="box local" x="499" y="401" width="400" height="115" rx="10"/>
+      <foreignObject x="513" y="409" width="372" height="99"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-local"><em class="step">03</em><b>机柜布局调整 + 上传推荐落位 Excel</b><p>黑色填充 blocked / 可用柜号连续 / 混合机柜角色 / 功率·PDU 校准；布局导致 BOM 数量变化 → 确认更新新 BOM（布局调整）</p></div></foreignObject>
+    </g><path class="edge" d="M 679 516 L 679 534" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="724" y="529.0" text-anchor="middle">逐 U 位</text><g id="b5">
+      <rect class="box local" x="499" y="534" width="400" height="100" rx="10"/>
+      <foreignObject x="513" y="542" width="372" height="84"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-local"><em class="step">04</em><b>RackLayout / 机柜内部 U 位</b><p>上传 RackLayout Excel 或逐 U 位编辑；U高 · 排布规则 · BOM 比对</p></div></foreignObject>
+    </g><path class="edge" d="M 679 634 L 679 660" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="724" y="651.0" text-anchor="middle">人工调整后校验</text><g id="dcons">
+      <polygon class="diamond" points="679,660.0 854.0,730 679,800.0 504.0,730"/>
+      <foreignObject x="570.5" y="683.8" width="217.0" height="92.4"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content decision-content"><b>人工调整后落位 / RackLayout 与 BOM 一致？</b><p>逐设备/型号/数量 应有 vs 实际</p></div></foreignObject>
+    </g><path class="edge" d="M 679 800 L 679 835" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="724" y="821.5" text-anchor="middle">否：不一致</text><g id="diff">
+      <rect class="box pending" x="499" y="835" width="400" height="125" rx="10"/>
+      <foreignObject x="513" y="843" width="372" height="109"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-pending"><em class="step">!</em><b>提醒：设备数量 / 型号错误清单</b><p>列出差异：设备/角色/型号 · BOM 应有 vs 实际 · 多/少数量 · 涉及机柜/U位；禁止生成初步资产机架位与保存项目；修正后回到 RackLayout 重新校验</p></div></foreignObject>
+    </g><path class="edge dashed" d="M 499 897 L 491.5 897.0 Q 484 897 484.0 889.5 L 484.0 591.5 Q 484 584 491.5 584.0 L 499 584" marker-end="url(#arrow-mint)"/><path class="edge" d="M 854 730 L 888.0 730.0 Q 898 730 898.0 740.0 L 898.0 1030.0 Q 898 1040 888.0 1040.0 L 859 1040" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="881" y="716" text-anchor="middle">是：一致</text><g id="b7">
+      <rect class="box local" x="499" y="985" width="400" height="110" rx="10"/>
+      <foreignObject x="513" y="993" width="372" height="94"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-local"><em class="step">05</em><b>生成初步资产机架位（六表）</b><p>IDC / Building / Room / Row / Rack / RackSpace；Unit No · Hpos · SN 预留 · DeviceType · Category · 网络角色；Rack Height/Electricity</p></div></foreignObject>
+    </g><path class="edge" d="M 679 1095 L 679 1120" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="724" y="1111.5" text-anchor="middle">固化项目快照</text><g id="b8">
+      <rect class="box local" x="499" y="1120" width="400" height="110" rx="10"/>
+      <foreignObject x="513" y="1128" width="372" height="94"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-local"><em class="step">06</em><b>保存为云端项目（唯一项目主数据）</b><p>离线仅保存本地草稿（ProjectStore）；联网保存时创建/更新云端项目版本快照（布局 + 初步资产机架位 + BOM 来源 + Data Hall）；六表导出→PART3</p></div></foreignObject>
+    </g><path class="edge" d="M 679 1230 L 679 1239" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="724" y="1238.5" text-anchor="middle">六表</text><g id="e2">
+      <rect class="terminal" x="479.0" y="1239.0" width="400" height="46" rx="23.0"/>
+      <foreignObject x="497.0" y="1245.0" width="364" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content terminal-content"><b>输出：项目资产机架位六表 / 快照 → PART3</b><p>需一致性校验通过、项目已保存、无未保存修改</p></div></foreignObject>
+    </g><g id="in2">
+      <rect class="note-shape" x="499" y="1320" width="400" height="205" rx="10"/>
+      <foreignObject x="513" y="1330" width="372" height="185"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content note-content"><b>外部输入点</b><ul><li>云端 BOMList Excel（解析/问答/确认/格式化/LLM 显式勾选）</li><li>BOM 调整模板 / 布局调整新 BOM</li><li>Data Hall JSON / Excel / 表单</li><li>推荐落位 Excel（黑色不可落位）</li><li>RackLayout Excel / 项目名称/版本备注</li></ul></div></foreignObject>
+    </g><g id="c1">
+      <rect class="box local" x="941" y="150" width="400" height="95" rx="10"/>
+      <foreignObject x="955" y="158" width="372" height="79"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-local"><em class="step">01</em><b>读取云端项目版本资产机架位</b><p>项目 / 机房 / 排 / 列 / 机柜 / U位 / 设备清单 / SN 预留 / 关联 BOM / Data Hall</p></div></foreignObject>
+    </g><path class="edge" d="M 1121 245 L 1121 265" marker-end="url(#arrow-mint)"/><text class="edge-label local" x="1166" y="259.0" text-anchor="middle">预填三来源</text><g id="c2">
+      <rect class="box local" x="941" y="265" width="400" height="110" rx="10"/>
+      <foreignObject x="955" y="273" width="372" height="94"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-purple"><em class="step">02</em><b>三来源预填 + 新建/克隆修订</b><p>资产注册表 / asset-ledger 文档（SHA-256）/ Rack 落位版本；身份校验 + 预览不自动绑定；草稿锁</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1121 375 L 1121 395" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1166" y="389.0" text-anchor="middle">编辑端接表</text><g id="c3">
+      <rect class="box local" x="941" y="395" width="400" height="120" rx="10"/>
+      <foreignObject x="955" y="403" width="372" height="104"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-purple"><em class="step">03</em><b>编辑端接表 + 校验</b><p>设备/端口/连线持久 ID；交换机互联 / 服务器接入；整口/lane 冲突；原子规划 Excel dry-run → apply；参考 JSON 只读</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1121 515 L 1121 535" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1166" y="529.0" text-anchor="middle">发布修订</text><g id="c4">
+      <rect class="box local" x="941" y="535" width="400" height="110" rx="10"/>
+      <foreignObject x="955" y="543" width="372" height="94"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-purple"><em class="step">04</em><b>发布规划修订（只读 / 计划锁）</b><p>发布 ≠ 端接表最终确认；发布后修订只读，可克隆下一草稿</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1121 645 L 1121 665" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1166" y="659.0" text-anchor="middle">独立确认</text><g id="c5">
+      <rect class="box local" x="941" y="665" width="400" height="100" rx="10"/>
+      <foreignObject x="955" y="673" width="372" height="84"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-purple"><em class="step">05</em><b>独立“确认端接表”动作</b><p>管理员/现场核对确认 → 生成确认快照；确认后端接表锁定（独立于发布）</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1121 765 L 1121 785" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1166" y="779.0" text-anchor="middle">SN + 登录元数据</text><g id="c6">
+      <rect class="box local" x="941" y="785" width="400" height="120" rx="10"/>
+      <foreignObject x="955" y="793" width="372" height="104"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-purple"><em class="step">06</em><b>保存 SN + 设备登录元数据</b><p>机架位/设备 SN · RackSpace SN；登录元数据：mgmt_ip/oob_ip/协议/端口/账号/auth_method/credential_ref（外部 Vault，不落明文）· 校验状态</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1121 905 L 1121 925" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1166" y="919.0" text-anchor="middle">部署实施</text><g id="c7">
+      <rect class="box pending" x="941" y="925" width="400" height="130" rx="10"/>
+      <foreignObject x="955" y="933" width="372" height="114"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-pending"><em class="step">07</em><b>部署实施面板（单一合并面板 · 旧实施回传已并入）</b><p>任务自动由资产机架位 + 端口连接表（linkId）生成，可批量调整 / 部署 Excel 导入导出；状态：待部署/到场/安装/接线/加电/验证/问题/失败；实施人/时间/照片附件；兼容旧实施字段</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1121 1055 L 1121 1068" marker-end="url(#arrow-purple)"/><g id="ddep">
+      <polygon class="diamond" points="1121,1068.0 1296.0,1130 1121,1192.0 946.0,1130"/>
+      <foreignObject x="1012.5" y="1089.08" width="217.0" height="81.84"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content decision-content"><b>部署实施全部完成？</b><p>所有设备/链路任务完成、无失败/未完项</p></div></foreignObject>
+    </g><path class="edge purple dashed" d="M 946 1130 L 938.0 1130.0 Q 930 1130 930.0 1122.0 L 930.0 995.5 Q 930 990 935.5 990.0 L 941 990" marker-end="url(#arrow-purple)"/><path class="edge purple" d="M 1121 1192 L 1121 1215" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1166" y="1207.5" text-anchor="middle">是：全部完成</text><g id="c8">
+      <rect class="box pending" x="941" y="1215" width="400" height="110" rx="10"/>
+      <foreignObject x="955" y="1223" width="372" height="94"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-pending"><em class="step">08</em><b>逐设备登录检查（所有登记管理 IP）</b><p>独立 collector 执行并回传 ingest API（Vault 凭据引用；后端不接触密码）；SSH/Telnet/HTTPS/SNMP/TACACS/Console；连通/认证/采集能力</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1121 1325 L 1121 1338" marker-end="url(#arrow-purple)"/><g id="dlogin">
+      <polygon class="diamond" points="1121,1338.0 1301.0,1405 1121,1472.0 941.0,1405"/>
+      <foreignObject x="1009.4" y="1360.78" width="223.2" height="88.44"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content decision-content"><b>所有设备登录逐项通过？</b><p>任一失败阻断；失败清单 / 原因 / 重试</p></div></foreignObject>
+    </g><path class="edge purple dashed" d="M 941 1405 L 935.5 1405.0 Q 930 1405 930.0 1399.5 L 930.0 1275.5 Q 930 1270 935.5 1270.0 L 941 1270" marker-end="url(#arrow-purple)"/><path class="edge purple" d="M 1121 1472 L 1121 1500" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1166" y="1490.0" text-anchor="middle">是：全部通过</text><g id="c9">
+      <rect class="box cloud" x="941" y="1500" width="400" height="110" rx="10"/>
+      <foreignObject x="955" y="1508" width="372" height="94"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-cloud"><em class="step">09</em><b>管理员确认进入运维</b><p>核对：端接表独立确认 + SN / 登录信息完整 + 部署完成 + 全部登录检查通过；记录操作人/时间/项目版本/审计</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1121 1610 L 1121 1630" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1166" y="1624.0" text-anchor="middle">确认进入运维</text><g id="c10">
+      <rect class="box cloud" x="941" y="1630" width="400" height="110" rx="10"/>
+      <foreignObject x="955" y="1638" width="372" height="94"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-cloud"><em class="step">10</em><b>项目自动进入运维阶段（operations）</b><p>开放运维入口；普通登录用户默认拥有项目运维权限，可操作告警</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1121 1740 L 1121 1760" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1166" y="1754.0" text-anchor="middle">输出上下文</text><g id="e3">
+      <rect class="terminal" x="921.0" y="1760.0" width="400" height="46" rx="23.0"/>
+      <foreignObject x="939.0" y="1766.0" width="364" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content terminal-content"><b>输出：项目运维上下文 → PART4</b><p>资产机架位 / SN / 端口连接表 / 设备登录元数据（脱敏）</p></div></foreignObject>
+    </g><g id="in3">
+      <rect class="note-shape" x="941" y="1828" width="400" height="180" rx="10"/>
+      <foreignObject x="955" y="1838" width="372" height="160"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content note-content"><b>外部输入点</b><ul><li>端口连接表 / 原子规划 Excel / 参考 JSON</li><li>资产注册表 / asset-ledger / Rack 落位预填</li><li>SN 信息 / 设备登录元数据 / 外部 Vault 凭据引用</li><li>部署实施 Excel / 现场照片附件 / 旧实施回传字段</li><li>登录检查结果 / 失败清单 / 重试记录</li></ul></div></foreignObject>
+    </g><g id="o1">
+      <rect class="box cloud" x="1383" y="150" width="400" height="110" rx="10"/>
+      <foreignObject x="1397" y="158" width="372" height="94"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-cloud"><em class="step">01</em><b>读取项目运维上下文（状态=运维）</b><p>项目资产机架位 / SN / 端口连接表 / 资产台账 / 关键网络设备 / 设备登录元数据（脱敏）</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1563 260 L 1563 280" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1608" y="274.0" text-anchor="middle">关联设备+资产</text><g id="o2">
+      <rect class="box cloud" x="1383" y="280" width="400" height="100" rx="10"/>
+      <foreignObject x="1397" y="288" width="372" height="84"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-cloud"><em class="step">02</em><b>关联关键网络设备 + 资产 + 登录元数据</b><p>GS/S/MS/BS/border · 机架位/U位/SN · 连接表 · 连通/认证状态（脱敏）</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1563 380 L 1563 400" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1608" y="394.0" text-anchor="middle">告警接入</text><g id="o3">
+      <rect class="box cloud" x="1383" y="400" width="400" height="130" rx="10"/>
+      <foreignObject x="1397" y="408" width="372" height="114"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-cloud"><em class="step">03</em><b>告警接入 → 统一事件中心</b><p>TACACS collector ingest · Switch SSH/SNMP/API · Syslog UDP/TCP · 统一 collector + ingest API；自建统一事件中心 + Nightingale API 定时拉取指标/告警入库</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1563 530 L 1563 550" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1608" y="544.0" text-anchor="middle">聚合大屏</text><g id="o4">
+      <rect class="box pending" x="1383" y="550" width="400" height="130" rx="10"/>
+      <foreignObject x="1397" y="558" width="372" height="114"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-pending"><em class="step">04</em><b>项目/机房监控大屏</b><p>关键设备健康 / 资产 / 告警趋势 / 风险总览；15–60s 可配刷新；可切换有权限项目；Nightingale 可嵌入/外链</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1563 680 L 1563 700" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1608" y="694.0" text-anchor="middle">大屏下方告警</text><g id="o5">
+      <rect class="box pending" x="1383" y="700" width="400" height="135" rx="10"/>
+      <foreignObject x="1397" y="708" width="372" height="119"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-pending"><em class="step">05</em><b>关键设备告警列表（大屏下方）</b><p>TACACS / Switch / Syslog / Nightingale 告警；按级别/时间/设备/机架位/资产/SN 筛选；所有登录用户可确认/备注/指派/关闭/导出（写审计）；系统内处置闭环，暂不接外部通知/工单；监控配置仅管理员/授权运维维护</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1563 835 L 1563 855" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1608" y="849.0" text-anchor="middle">告警定位</text><g id="o6">
+      <rect class="box pending" x="1383" y="855" width="400" height="130" rx="10"/>
+      <foreignObject x="1397" y="863" width="372" height="114"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content tag-pending"><em class="step">06</em><b>拓扑视图指引</b><p>基于项目资产机架位 + 端口连接表 + 网络角色层级：告警设备/端口 → 机柜机架位/U位/SN → 端口连接/对端；返回告警上下文</p></div></foreignObject>
+    </g><path class="edge purple" d="M 1563 985 L 1563 1010" marker-end="url(#arrow-purple)"/><text class="edge-label purple" x="1608" y="1001.5" text-anchor="middle">运维闭环</text><g id="e4">
+      <rect class="terminal" x="1363.0" y="1012.0" width="400" height="46" rx="23.0"/>
+      <foreignObject x="1381.0" y="1018.0" width="364" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content terminal-content"><b>运维闭环：监控大屏 + 告警列表 + 拓扑指引</b><p>所有登录用户默认可访问并操作告警；写入审计</p></div></foreignObject>
+    </g><g id="in4">
+      <rect class="note-shape" x="1383" y="1090" width="400" height="195" rx="10"/>
+      <foreignObject x="1397" y="1100" width="372" height="175"><div xmlns="http://www.w3.org/1999/xhtml" class="fo-content note-content"><b>外部输入 / 接入点</b><ul><li>TACACS collector ingest（账号/认证事件）</li><li>Switch 端口/状态告警（SSH/SNMP/API）</li><li>Syslog 设备日志（UDP/TCP 采集）</li><li>监控指标/阈值/Nightingale API 地址/Token/字段映射（管理员/授权运维维护）</li><li>项目资产机架位 / SN / 端口连接表 / 资产台账</li></ul></div></foreignObject>
+    </g><rect x="23" y="2035" width="1754" height="40" rx="10" fill="rgba(11,17,25,.9)" stroke="rgba(174,197,230,.22)"/><text x="900" y="2060" fill="#b9c6db" font-family="PingFang SC,Microsoft YaHei,sans-serif" font-size="12" text-anchor="middle">权限：PART 1 Bom测算 / PART 2 设计规划 仅 admin ｜ PART 3 实施交付 独立权限、默认不授予、按需授予（全部实施交付操作；最终入运维由 admin 确认）｜ PART 4 项目运维 默认所有登录用户可访问并操作告警（写审计）；监控配置仅 admin/授权运维维护</text></svg>

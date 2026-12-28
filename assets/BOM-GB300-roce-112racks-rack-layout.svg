@@ -1,0 +1,1816 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="layout-svg" data-placement-svg viewBox="0 0 18000 41000" role="img" aria-label="机房机柜布局，包含 225 个机柜" preserveAspectRatio="xMinYMin meet"><style>
+      .rl-room{fill:#0b1714;stroke:#39554a;stroke-width:28}.rl-zone{fill:#0c201a;stroke:#254838;stroke-width:18}.rl-rowlabel{fill:#9bdac6;font-size:180px;font-weight:600}.rl-name{fill:#eaf7ee;font-size:250px;font-weight:700}.rl-units{fill:#9cb5aa;font-size:160px}.rl-aisle{fill:#274032;fill-opacity:.7;stroke:#354e40;stroke-width:12}.rl-txt{pointer-events:none;user-select:none;font-family:Arial,"PingFang SC",sans-serif}.rl-cell{stroke:#172529;stroke-width:14}.rl-cell-selected{stroke:#50f0b4;stroke-width:38}.rl-dim{fill:#658779;font-size:140px}.rl-box-label{fill:#061611;font-weight:700;font-size:120px}.rl-cell:hover{stroke:#d6ffe8;stroke-width:24}
+    </style>
+      <rect x="0" y="0" width="18000" height="41000" class="rl-room"/>
+      <text x="1600" y="460" class="rl-name rl-txt">DC1 · Data Hall A</text>
+      <text x="16400" y="460" text-anchor="end" class="rl-units rl-txt">DC1-MH-A · 18,000 × 41,000 mm · 25 MW</text><g data-row-id="R1" data-row-room="DC1-MH-A"><rect x="5310" y="1450" width="7380" height="1520" class="rl-zone"/><text x="4150" y="2330" class="rl-rowlabel rl-txt">Row R1 · HAC front</text></g><g data-row-id="R2" data-row-room="DC1-MH-A"><rect x="5010" y="2650" width="7980" height="1520" class="rl-zone"/><text x="3850" y="3530" class="rl-rowlabel rl-txt">Row R2 · HAC rear</text><rect x="5100" y="4100" width="7800" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="4550" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g data-row-id="R3" data-row-room="DC1-MH-A"><rect x="4710" y="5350" width="8580" height="1520" class="rl-zone"/><text x="3550" y="6230" class="rl-rowlabel rl-txt">Row R3 · HAC front</text></g><g data-row-id="R4" data-row-room="DC1-MH-A"><rect x="5010" y="6550" width="7980" height="1520" class="rl-zone"/><text x="3850" y="7430" class="rl-rowlabel rl-txt">Row R4 · HAC rear</text><rect x="5100" y="8000" width="7800" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="8450" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g data-row-id="R5" data-row-room="DC1-MH-A"><rect x="5010" y="9250" width="7980" height="1520" class="rl-zone"/><text x="3850" y="10130" class="rl-rowlabel rl-txt">Row R5 · HAC front</text></g><g data-row-id="R6" data-row-room="DC1-MH-A"><rect x="5310" y="10450" width="7380" height="1520" class="rl-zone"/><text x="4150" y="11330" class="rl-rowlabel rl-txt">Row R6 · HAC rear</text><rect x="5400" y="11900" width="7200" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="12350" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g data-row-id="R7" data-row-room="DC1-MH-A"><rect x="5010" y="13150" width="7980" height="1520" class="rl-zone"/><text x="3850" y="14030" class="rl-rowlabel rl-txt">Row R7 · HAC front</text></g><g data-row-id="R8" data-row-room="DC1-MH-A"><rect x="5310" y="14350" width="7380" height="1520" class="rl-zone"/><text x="4150" y="15230" class="rl-rowlabel rl-txt">Row R8 · HAC rear</text><rect x="5400" y="15800" width="7200" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="16250" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g data-row-id="R9" data-row-room="DC1-MH-A"><rect x="5310" y="17050" width="7380" height="1520" class="rl-zone"/><text x="4150" y="17930" class="rl-rowlabel rl-txt">Row R9 · HAC front</text></g><g data-row-id="R10" data-row-room="DC1-MH-A"><rect x="5310" y="18250" width="7380" height="1520" class="rl-zone"/><text x="4150" y="19130" class="rl-rowlabel rl-txt">Row R10 · HAC rear</text><rect x="5400" y="19700" width="7200" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="20150" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g data-row-id="R11" data-row-room="DC1-MH-A"><rect x="5310" y="20950" width="7380" height="1520" class="rl-zone"/><text x="4150" y="21830" class="rl-rowlabel rl-txt">Row R11 · HAC front</text></g><g data-row-id="R12" data-row-room="DC1-MH-A"><rect x="5310" y="22150" width="7380" height="1520" class="rl-zone"/><text x="4150" y="23030" class="rl-rowlabel rl-txt">Row R12 · HAC rear</text><rect x="5400" y="23600" width="7200" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="24050" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g data-row-id="R13" data-row-room="DC1-MH-A"><rect x="5310" y="24850" width="7380" height="1520" class="rl-zone"/><text x="4150" y="25730" class="rl-rowlabel rl-txt">Row R13 · HAC front</text></g><g data-row-id="R14" data-row-room="DC1-MH-A"><rect x="5310" y="26050" width="7380" height="1520" class="rl-zone"/><text x="4150" y="26930" class="rl-rowlabel rl-txt">Row R14 · HAC rear</text><rect x="5400" y="27500" width="7200" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="27950" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g data-row-id="R15" data-row-room="DC1-MH-A"><rect x="5310" y="28750" width="7380" height="1520" class="rl-zone"/><text x="4150" y="29630" class="rl-rowlabel rl-txt">Row R15 · HAC front</text></g><g data-row-id="R16" data-row-room="DC1-MH-A"><rect x="5310" y="29950" width="7380" height="1520" class="rl-zone"/><text x="4150" y="30830" class="rl-rowlabel rl-txt">Row R16 · HAC rear</text><rect x="5400" y="31400" width="7200" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="31850" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g data-row-id="R17" data-row-room="DC1-MH-A"><rect x="4110" y="32650" width="9780" height="1520" class="rl-zone"/><text x="2950" y="33530" class="rl-rowlabel rl-txt">Row R17 · Core Pod / Spine</text></g><g data-row-id="R18" data-row-room="DC1-MH-A"><rect x="8610" y="33850" width="780" height="1520" class="rl-zone"/><text x="7450" y="34730" class="rl-rowlabel rl-txt">Row R18 · Core Pod / Spine</text><rect x="8700" y="35300" width="600" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="35750" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g data-row-id="R19" data-row-room="DC1-MH-A"><rect x="6510" y="36550" width="4980" height="1520" class="rl-zone"/><text x="5350" y="37430" class="rl-rowlabel rl-txt">Row R19 · HPS / Data lake</text></g><g data-row-id="R20" data-row-room="DC1-MH-A"><rect x="8310" y="37750" width="1380" height="1520" class="rl-zone"/><text x="7150" y="38630" class="rl-rowlabel rl-txt">Row R20 · Future expansion</text><rect x="8400" y="39200" width="1200" height="1300" class="rl-aisle"/>
+        <text class="rl-units rl-txt" x="9000" y="39650" text-anchor="middle">热通道 / HOT AISLE · 1,500 mm</text></g><g tabindex="0" role="button" aria-label="gpu-002, GB300 NVL72 计算机柜, Row R1, 第 2 位" data-rack-id="gpu-002" data-rack-type="gpu" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 02 · 72 u" style="cursor:grab">
+         <title>gpu-002 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R1 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="1624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="2050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="5700" y="2540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-003, GB300 NVL72 计算机柜, Row R1, 第 3 位" data-rack-id="gpu-003" data-rack-type="gpu" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 03 · 72 u" style="cursor:grab">
+         <title>gpu-003 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R1 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="1624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="2050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6300" y="2540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-004, GB300 NVL72 计算机柜, Row R1, 第 4 位" data-rack-id="gpu-004" data-rack-type="gpu" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 04 · 72 u" style="cursor:grab">
+         <title>gpu-004 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R1 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="1624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="2050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="6900" y="2540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-005, GB300 NVL72 计算机柜, Row R1, 第 5 位" data-rack-id="gpu-005" data-rack-type="gpu" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 05 · 72 u" style="cursor:grab">
+         <title>gpu-005 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R1 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="1624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="2050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="7500" y="2540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-006, GB300 NVL72 计算机柜, Row R1, 第 6 位" data-rack-id="gpu-006" data-rack-type="gpu" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 06 · 72 u" style="cursor:grab">
+         <title>gpu-006 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R1 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="1624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="2050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8100" y="2540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-007, GB300 NVL72 计算机柜, Row R1, 第 7 位" data-rack-id="gpu-007" data-rack-type="gpu" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 07 · 72 u" style="cursor:grab">
+         <title>gpu-007 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R1 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="1624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="2050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="8700" y="2540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-113, Spectrum-X 计算交换机柜, Row R1, 第 8 位" data-rack-id="spx-113" data-rack-type="spx" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 113 · 8 u" style="cursor:grab">
+         <title>spx-113 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R1 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9014" y="1624" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9300" y="2050" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9300" y="2540" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-129, Spectrum-X 计算交换机柜, Row R1, 第 9 位" data-rack-id="spx-129" data-rack-type="spx" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 129 · 8 u" style="cursor:grab">
+         <title>spx-129 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R1 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="1624" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="2050" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="9900" y="2540" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-161, 融合 Ethernet 机柜, Row R1, 第 10 位" data-rack-id="eth-161" data-rack-type="eth" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 161 · 8 u" style="cursor:grab">
+         <title>eth-161 · 融合 Ethernet 机柜
+DC1-MH-A / Row R1 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10214" y="1624" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="10500" y="2050" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="10500" y="2540" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-173, OOB / 管理机柜, Row R1, 第 11 位" data-rack-id="oob-173" data-rack-type="oob" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="OOB 173 · 8 u" style="cursor:grab">
+         <title>oob-173 · OOB / 管理机柜
+DC1-MH-A / Row R1 / 11
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="10814" y="1624" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11100" y="2050" class="rl-box-label rl-txt" text-anchor="middle">OOB · 11</text>
+         <text x="11100" y="2540" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-192, 液冷 CDU, Row R1, 第 12 位" data-rack-id="cdu-192" data-rack-type="cdu" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 192 · 1 u" style="cursor:grab">
+         <title>cdu-192 · 液冷 CDU
+DC1-MH-A / Row R1 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="1624" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="2050" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="11700" y="2540" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-194, 液冷 CDU, Row R1, 第 13 位" data-rack-id="cdu-194" data-rack-type="cdu" data-rack-row="R1" data-rack-room="DC1-MH-A" data-rack-position="13" data-rack-label="CDU 194 · 1 u" style="cursor:grab">
+         <title>cdu-194 · 液冷 CDU
+DC1-MH-A / Row R1 / 13
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="1624" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="2050" class="rl-box-label rl-txt" text-anchor="middle">CDU · 13</text>
+         <text x="12300" y="2540" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-008, GB300 NVL72 计算机柜, Row R2, 第 1 位" data-rack-id="gpu-008" data-rack-type="gpu" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 08 · 72 u" style="cursor:grab">
+         <title>gpu-008 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R2 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5114" y="2824" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5400" y="3250" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5400" y="3740" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-009, GB300 NVL72 计算机柜, Row R2, 第 2 位" data-rack-id="gpu-009" data-rack-type="gpu" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 09 · 72 u" style="cursor:grab">
+         <title>gpu-009 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R2 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5714" y="2824" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6000" y="3250" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6000" y="3740" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-010, GB300 NVL72 计算机柜, Row R2, 第 3 位" data-rack-id="gpu-010" data-rack-type="gpu" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 10 · 72 u" style="cursor:grab">
+         <title>gpu-010 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R2 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6314" y="2824" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6600" y="3250" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6600" y="3740" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-011, GB300 NVL72 计算机柜, Row R2, 第 4 位" data-rack-id="gpu-011" data-rack-type="gpu" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 11 · 72 u" style="cursor:grab">
+         <title>gpu-011 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R2 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6914" y="2824" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7200" y="3250" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7200" y="3740" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-012, GB300 NVL72 计算机柜, Row R2, 第 5 位" data-rack-id="gpu-012" data-rack-type="gpu" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 12 · 72 u" style="cursor:grab">
+         <title>gpu-012 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R2 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7514" y="2824" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7800" y="3250" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="7800" y="3740" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-013, GB300 NVL72 计算机柜, Row R2, 第 6 位" data-rack-id="gpu-013" data-rack-type="gpu" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 13 · 72 u" style="cursor:grab">
+         <title>gpu-013 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R2 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8114" y="2824" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8400" y="3250" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8400" y="3740" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-014, GB300 NVL72 计算机柜, Row R2, 第 7 位" data-rack-id="gpu-014" data-rack-type="gpu" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 14 · 72 u" style="cursor:grab">
+         <title>gpu-014 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R2 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8714" y="2824" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9000" y="3250" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9000" y="3740" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-121, Spectrum-X 计算交换机柜, Row R2, 第 8 位" data-rack-id="spx-121" data-rack-type="spx" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 121 · 8 u" style="cursor:grab">
+         <title>spx-121 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R2 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9314" y="2824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9600" y="3250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9600" y="3740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-137, Spectrum-X 计算交换机柜, Row R2, 第 9 位" data-rack-id="spx-137" data-rack-type="spx" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 137 · 8 u" style="cursor:grab">
+         <title>spx-137 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R2 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9914" y="2824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10200" y="3250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10200" y="3740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-169, 融合 Ethernet 机柜, Row R2, 第 10 位" data-rack-id="eth-169" data-rack-type="eth" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 169 · 8 u" style="cursor:grab">
+         <title>eth-169 · 融合 Ethernet 机柜
+DC1-MH-A / Row R2 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10514" y="2824" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="10800" y="3250" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="10800" y="3740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-181, OOB / 管理机柜, Row R2, 第 11 位" data-rack-id="oob-181" data-rack-type="oob" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="OOB 181 · 8 u" style="cursor:grab">
+         <title>oob-181 · OOB / 管理机柜
+DC1-MH-A / Row R2 / 11
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="11114" y="2824" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11400" y="3250" class="rl-box-label rl-txt" text-anchor="middle">OOB · 11</text>
+         <text x="11400" y="3740" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-193, 液冷 CDU, Row R2, 第 12 位" data-rack-id="cdu-193" data-rack-type="cdu" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 193 · 1 u" style="cursor:grab">
+         <title>cdu-193 · 液冷 CDU
+DC1-MH-A / Row R2 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11714" y="2824" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12000" y="3250" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12000" y="3740" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-195, 液冷 CDU, Row R2, 第 13 位" data-rack-id="cdu-195" data-rack-type="cdu" data-rack-row="R2" data-rack-room="DC1-MH-A" data-rack-position="13" data-rack-label="CDU 195 · 1 u" style="cursor:grab">
+         <title>cdu-195 · 液冷 CDU
+DC1-MH-A / Row R2 / 13
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12314" y="2824" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12600" y="3250" class="rl-box-label rl-txt" text-anchor="middle">CDU · 13</text>
+         <text x="12600" y="3740" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-015, GB300 NVL72 计算机柜, Row R3, 第 1 位" data-rack-id="gpu-015" data-rack-type="gpu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 15 · 72 u" style="cursor:grab">
+         <title>gpu-015 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R3 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="4814" y="5524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5100" y="5950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5100" y="6440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-016, GB300 NVL72 计算机柜, Row R3, 第 2 位" data-rack-id="gpu-016" data-rack-type="gpu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 16 · 72 u" style="cursor:grab">
+         <title>gpu-016 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R3 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="5524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="5950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="5700" y="6440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-001, GB300 NVL72 计算机柜, Row R3, 第 3 位" data-rack-id="gpu-001" data-rack-type="gpu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 01 · 72 u" style="cursor:grab">
+         <title>gpu-001 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R3 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="5524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell rl-cell-selected"/>
+         <text x="6300" y="5950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6300" y="6440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-017, GB300 NVL72 计算机柜, Row R3, 第 4 位" data-rack-id="gpu-017" data-rack-type="gpu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 17 · 72 u" style="cursor:grab">
+         <title>gpu-017 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R3 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="5524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="5950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="6900" y="6440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-018, GB300 NVL72 计算机柜, Row R3, 第 5 位" data-rack-id="gpu-018" data-rack-type="gpu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 18 · 72 u" style="cursor:grab">
+         <title>gpu-018 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R3 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="5524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="5950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="7500" y="6440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-019, GB300 NVL72 计算机柜, Row R3, 第 6 位" data-rack-id="gpu-019" data-rack-type="gpu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 19 · 72 u" style="cursor:grab">
+         <title>gpu-019 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R3 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="5524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="5950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8100" y="6440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-020, GB300 NVL72 计算机柜, Row R3, 第 7 位" data-rack-id="gpu-020" data-rack-type="gpu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 20 · 72 u" style="cursor:grab">
+         <title>gpu-020 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R3 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="5524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="5950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="8700" y="6440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-021, GB300 NVL72 计算机柜, Row R3, 第 8 位" data-rack-id="gpu-021" data-rack-type="gpu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="NVL72 21 · 72 u" style="cursor:grab">
+         <title>gpu-021 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R3 / 8
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="5524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="5950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 8</text>
+         <text x="9300" y="6440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-114, Spectrum-X 计算交换机柜, Row R3, 第 9 位" data-rack-id="spx-114" data-rack-type="spx" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 114 · 8 u" style="cursor:grab">
+         <title>spx-114 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R3 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="5524" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="5950" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="9900" y="6440" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-130, Spectrum-X 计算交换机柜, Row R3, 第 10 位" data-rack-id="spx-130" data-rack-type="spx" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Sp-X 130 · 8 u" style="cursor:grab">
+         <title>spx-130 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R3 / 10
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="5524" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="5950" class="rl-box-label rl-txt" text-anchor="middle">SpX · 10</text>
+         <text x="10500" y="6440" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-162, 融合 Ethernet 机柜, Row R3, 第 11 位" data-rack-id="eth-162" data-rack-type="eth" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="Eth 162 · 8 u" style="cursor:grab">
+         <title>eth-162 · 融合 Ethernet 机柜
+DC1-MH-A / Row R3 / 11
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10814" y="5524" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="11100" y="5950" class="rl-box-label rl-txt" text-anchor="middle">Eth · 11</text>
+         <text x="11100" y="6440" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-174, OOB / 管理机柜, Row R3, 第 12 位" data-rack-id="oob-174" data-rack-type="oob" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="OOB 174 · 8 u" style="cursor:grab">
+         <title>oob-174 · OOB / 管理机柜
+DC1-MH-A / Row R3 / 12
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="11414" y="5524" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11700" y="5950" class="rl-box-label rl-txt" text-anchor="middle">OOB · 12</text>
+         <text x="11700" y="6440" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-196, 液冷 CDU, Row R3, 第 13 位" data-rack-id="cdu-196" data-rack-type="cdu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="13" data-rack-label="CDU 196 · 1 u" style="cursor:grab">
+         <title>cdu-196 · 液冷 CDU
+DC1-MH-A / Row R3 / 13
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="5524" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="5950" class="rl-box-label rl-txt" text-anchor="middle">CDU · 13</text>
+         <text x="12300" y="6440" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-198, 液冷 CDU, Row R3, 第 14 位" data-rack-id="cdu-198" data-rack-type="cdu" data-rack-row="R3" data-rack-room="DC1-MH-A" data-rack-position="14" data-rack-label="CDU 198 · 1 u" style="cursor:grab">
+         <title>cdu-198 · 液冷 CDU
+DC1-MH-A / Row R3 / 14
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12614" y="5524" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12900" y="5950" class="rl-box-label rl-txt" text-anchor="middle">CDU · 14</text>
+         <text x="12900" y="6440" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-022, GB300 NVL72 计算机柜, Row R4, 第 1 位" data-rack-id="gpu-022" data-rack-type="gpu" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 22 · 72 u" style="cursor:grab">
+         <title>gpu-022 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R4 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5114" y="6724" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5400" y="7150" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5400" y="7640" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-023, GB300 NVL72 计算机柜, Row R4, 第 2 位" data-rack-id="gpu-023" data-rack-type="gpu" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 23 · 72 u" style="cursor:grab">
+         <title>gpu-023 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R4 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5714" y="6724" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6000" y="7150" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6000" y="7640" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-024, GB300 NVL72 计算机柜, Row R4, 第 3 位" data-rack-id="gpu-024" data-rack-type="gpu" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 24 · 72 u" style="cursor:grab">
+         <title>gpu-024 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R4 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6314" y="6724" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6600" y="7150" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6600" y="7640" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-025, GB300 NVL72 计算机柜, Row R4, 第 4 位" data-rack-id="gpu-025" data-rack-type="gpu" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 25 · 72 u" style="cursor:grab">
+         <title>gpu-025 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R4 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6914" y="6724" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7200" y="7150" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7200" y="7640" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-026, GB300 NVL72 计算机柜, Row R4, 第 5 位" data-rack-id="gpu-026" data-rack-type="gpu" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 26 · 72 u" style="cursor:grab">
+         <title>gpu-026 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R4 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7514" y="6724" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7800" y="7150" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="7800" y="7640" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-027, GB300 NVL72 计算机柜, Row R4, 第 6 位" data-rack-id="gpu-027" data-rack-type="gpu" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 27 · 72 u" style="cursor:grab">
+         <title>gpu-027 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R4 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8114" y="6724" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8400" y="7150" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8400" y="7640" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-028, GB300 NVL72 计算机柜, Row R4, 第 7 位" data-rack-id="gpu-028" data-rack-type="gpu" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 28 · 72 u" style="cursor:grab">
+         <title>gpu-028 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R4 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8714" y="6724" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9000" y="7150" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9000" y="7640" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-122, Spectrum-X 计算交换机柜, Row R4, 第 8 位" data-rack-id="spx-122" data-rack-type="spx" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 122 · 8 u" style="cursor:grab">
+         <title>spx-122 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R4 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9314" y="6724" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9600" y="7150" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9600" y="7640" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-138, Spectrum-X 计算交换机柜, Row R4, 第 9 位" data-rack-id="spx-138" data-rack-type="spx" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 138 · 8 u" style="cursor:grab">
+         <title>spx-138 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R4 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9914" y="6724" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10200" y="7150" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10200" y="7640" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-170, 融合 Ethernet 机柜, Row R4, 第 10 位" data-rack-id="eth-170" data-rack-type="eth" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 170 · 8 u" style="cursor:grab">
+         <title>eth-170 · 融合 Ethernet 机柜
+DC1-MH-A / Row R4 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10514" y="6724" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="10800" y="7150" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="10800" y="7640" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-182, OOB / 管理机柜, Row R4, 第 11 位" data-rack-id="oob-182" data-rack-type="oob" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="OOB 182 · 8 u" style="cursor:grab">
+         <title>oob-182 · OOB / 管理机柜
+DC1-MH-A / Row R4 / 11
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="11114" y="6724" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11400" y="7150" class="rl-box-label rl-txt" text-anchor="middle">OOB · 11</text>
+         <text x="11400" y="7640" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-197, 液冷 CDU, Row R4, 第 12 位" data-rack-id="cdu-197" data-rack-type="cdu" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 197 · 1 u" style="cursor:grab">
+         <title>cdu-197 · 液冷 CDU
+DC1-MH-A / Row R4 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11714" y="6724" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12000" y="7150" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12000" y="7640" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-199, 液冷 CDU, Row R4, 第 13 位" data-rack-id="cdu-199" data-rack-type="cdu" data-rack-row="R4" data-rack-room="DC1-MH-A" data-rack-position="13" data-rack-label="CDU 199 · 1 u" style="cursor:grab">
+         <title>cdu-199 · 液冷 CDU
+DC1-MH-A / Row R4 / 13
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12314" y="6724" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12600" y="7150" class="rl-box-label rl-txt" text-anchor="middle">CDU · 13</text>
+         <text x="12600" y="7640" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-029, GB300 NVL72 计算机柜, Row R5, 第 1 位" data-rack-id="gpu-029" data-rack-type="gpu" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 29 · 72 u" style="cursor:grab">
+         <title>gpu-029 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R5 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5114" y="9424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5400" y="9850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5400" y="10340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-030, GB300 NVL72 计算机柜, Row R5, 第 2 位" data-rack-id="gpu-030" data-rack-type="gpu" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 30 · 72 u" style="cursor:grab">
+         <title>gpu-030 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R5 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5714" y="9424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6000" y="9850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6000" y="10340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-031, GB300 NVL72 计算机柜, Row R5, 第 3 位" data-rack-id="gpu-031" data-rack-type="gpu" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 31 · 72 u" style="cursor:grab">
+         <title>gpu-031 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R5 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6314" y="9424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6600" y="9850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6600" y="10340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-032, GB300 NVL72 计算机柜, Row R5, 第 4 位" data-rack-id="gpu-032" data-rack-type="gpu" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 32 · 72 u" style="cursor:grab">
+         <title>gpu-032 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R5 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6914" y="9424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7200" y="9850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7200" y="10340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-033, GB300 NVL72 计算机柜, Row R5, 第 5 位" data-rack-id="gpu-033" data-rack-type="gpu" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 33 · 72 u" style="cursor:grab">
+         <title>gpu-033 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R5 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7514" y="9424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7800" y="9850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="7800" y="10340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-034, GB300 NVL72 计算机柜, Row R5, 第 6 位" data-rack-id="gpu-034" data-rack-type="gpu" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 34 · 72 u" style="cursor:grab">
+         <title>gpu-034 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R5 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8114" y="9424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8400" y="9850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8400" y="10340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-035, GB300 NVL72 计算机柜, Row R5, 第 7 位" data-rack-id="gpu-035" data-rack-type="gpu" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 35 · 72 u" style="cursor:grab">
+         <title>gpu-035 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R5 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8714" y="9424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9000" y="9850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9000" y="10340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-115, Spectrum-X 计算交换机柜, Row R5, 第 8 位" data-rack-id="spx-115" data-rack-type="spx" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 115 · 8 u" style="cursor:grab">
+         <title>spx-115 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R5 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9314" y="9424" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9600" y="9850" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9600" y="10340" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-131, Spectrum-X 计算交换机柜, Row R5, 第 9 位" data-rack-id="spx-131" data-rack-type="spx" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 131 · 8 u" style="cursor:grab">
+         <title>spx-131 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R5 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9914" y="9424" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10200" y="9850" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10200" y="10340" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-163, 融合 Ethernet 机柜, Row R5, 第 10 位" data-rack-id="eth-163" data-rack-type="eth" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 163 · 8 u" style="cursor:grab">
+         <title>eth-163 · 融合 Ethernet 机柜
+DC1-MH-A / Row R5 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10514" y="9424" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="10800" y="9850" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="10800" y="10340" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-175, OOB / 管理机柜, Row R5, 第 11 位" data-rack-id="oob-175" data-rack-type="oob" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="OOB 175 · 8 u" style="cursor:grab">
+         <title>oob-175 · OOB / 管理机柜
+DC1-MH-A / Row R5 / 11
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="11114" y="9424" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11400" y="9850" class="rl-box-label rl-txt" text-anchor="middle">OOB · 11</text>
+         <text x="11400" y="10340" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-201, 液冷 CDU, Row R5, 第 12 位" data-rack-id="cdu-201" data-rack-type="cdu" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 201 · 1 u" style="cursor:grab">
+         <title>cdu-201 · 液冷 CDU
+DC1-MH-A / Row R5 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11714" y="9424" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12000" y="9850" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12000" y="10340" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-203, 液冷 CDU, Row R5, 第 13 位" data-rack-id="cdu-203" data-rack-type="cdu" data-rack-row="R5" data-rack-room="DC1-MH-A" data-rack-position="13" data-rack-label="CDU 203 · 1 u" style="cursor:grab">
+         <title>cdu-203 · 液冷 CDU
+DC1-MH-A / Row R5 / 13
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12314" y="9424" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12600" y="9850" class="rl-box-label rl-txt" text-anchor="middle">CDU · 13</text>
+         <text x="12600" y="10340" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-036, GB300 NVL72 计算机柜, Row R6, 第 1 位" data-rack-id="gpu-036" data-rack-type="gpu" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 36 · 72 u" style="cursor:grab">
+         <title>gpu-036 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R6 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="10624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="11050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="11540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-037, GB300 NVL72 计算机柜, Row R6, 第 2 位" data-rack-id="gpu-037" data-rack-type="gpu" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 37 · 72 u" style="cursor:grab">
+         <title>gpu-037 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R6 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="10624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="11050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="11540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-038, GB300 NVL72 计算机柜, Row R6, 第 3 位" data-rack-id="gpu-038" data-rack-type="gpu" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 38 · 72 u" style="cursor:grab">
+         <title>gpu-038 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R6 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="10624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="11050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="11540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-039, GB300 NVL72 计算机柜, Row R6, 第 4 位" data-rack-id="gpu-039" data-rack-type="gpu" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 39 · 72 u" style="cursor:grab">
+         <title>gpu-039 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R6 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="10624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="11050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="11540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-040, GB300 NVL72 计算机柜, Row R6, 第 5 位" data-rack-id="gpu-040" data-rack-type="gpu" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 40 · 72 u" style="cursor:grab">
+         <title>gpu-040 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R6 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="10624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="11050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="11540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-041, GB300 NVL72 计算机柜, Row R6, 第 6 位" data-rack-id="gpu-041" data-rack-type="gpu" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 41 · 72 u" style="cursor:grab">
+         <title>gpu-041 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R6 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="10624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="11050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="11540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-042, GB300 NVL72 计算机柜, Row R6, 第 7 位" data-rack-id="gpu-042" data-rack-type="gpu" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 42 · 72 u" style="cursor:grab">
+         <title>gpu-042 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R6 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="10624" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="11050" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="11540" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-123, Spectrum-X 计算交换机柜, Row R6, 第 8 位" data-rack-id="spx-123" data-rack-type="spx" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 123 · 8 u" style="cursor:grab">
+         <title>spx-123 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R6 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="10624" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="11050" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="11540" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-139, Spectrum-X 计算交换机柜, Row R6, 第 9 位" data-rack-id="spx-139" data-rack-type="spx" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 139 · 8 u" style="cursor:grab">
+         <title>spx-139 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R6 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="10624" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="11050" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="11540" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-171, 融合 Ethernet 机柜, Row R6, 第 10 位" data-rack-id="eth-171" data-rack-type="eth" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 171 · 8 u" style="cursor:grab">
+         <title>eth-171 · 融合 Ethernet 机柜
+DC1-MH-A / Row R6 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10814" y="10624" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="11100" y="11050" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="11100" y="11540" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-200, 液冷 CDU, Row R6, 第 11 位" data-rack-id="cdu-200" data-rack-type="cdu" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 200 · 1 u" style="cursor:grab">
+         <title>cdu-200 · 液冷 CDU
+DC1-MH-A / Row R6 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="10624" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="11050" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="11540" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-202, 液冷 CDU, Row R6, 第 12 位" data-rack-id="cdu-202" data-rack-type="cdu" data-rack-row="R6" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 202 · 1 u" style="cursor:grab">
+         <title>cdu-202 · 液冷 CDU
+DC1-MH-A / Row R6 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="10624" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="11050" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="11540" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-043, GB300 NVL72 计算机柜, Row R7, 第 1 位" data-rack-id="gpu-043" data-rack-type="gpu" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 43 · 72 u" style="cursor:grab">
+         <title>gpu-043 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R7 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5114" y="13324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5400" y="13750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5400" y="14240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-044, GB300 NVL72 计算机柜, Row R7, 第 2 位" data-rack-id="gpu-044" data-rack-type="gpu" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 44 · 72 u" style="cursor:grab">
+         <title>gpu-044 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R7 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5714" y="13324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6000" y="13750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6000" y="14240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-045, GB300 NVL72 计算机柜, Row R7, 第 3 位" data-rack-id="gpu-045" data-rack-type="gpu" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 45 · 72 u" style="cursor:grab">
+         <title>gpu-045 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R7 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6314" y="13324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6600" y="13750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6600" y="14240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-046, GB300 NVL72 计算机柜, Row R7, 第 4 位" data-rack-id="gpu-046" data-rack-type="gpu" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 46 · 72 u" style="cursor:grab">
+         <title>gpu-046 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R7 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6914" y="13324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7200" y="13750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7200" y="14240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-047, GB300 NVL72 计算机柜, Row R7, 第 5 位" data-rack-id="gpu-047" data-rack-type="gpu" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 47 · 72 u" style="cursor:grab">
+         <title>gpu-047 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R7 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7514" y="13324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7800" y="13750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="7800" y="14240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-048, GB300 NVL72 计算机柜, Row R7, 第 6 位" data-rack-id="gpu-048" data-rack-type="gpu" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 48 · 72 u" style="cursor:grab">
+         <title>gpu-048 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R7 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8114" y="13324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8400" y="13750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8400" y="14240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-049, GB300 NVL72 计算机柜, Row R7, 第 7 位" data-rack-id="gpu-049" data-rack-type="gpu" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 49 · 72 u" style="cursor:grab">
+         <title>gpu-049 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R7 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8714" y="13324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9000" y="13750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9000" y="14240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-116, Spectrum-X 计算交换机柜, Row R7, 第 8 位" data-rack-id="spx-116" data-rack-type="spx" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 116 · 8 u" style="cursor:grab">
+         <title>spx-116 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R7 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9314" y="13324" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9600" y="13750" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9600" y="14240" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-132, Spectrum-X 计算交换机柜, Row R7, 第 9 位" data-rack-id="spx-132" data-rack-type="spx" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 132 · 8 u" style="cursor:grab">
+         <title>spx-132 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R7 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9914" y="13324" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10200" y="13750" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10200" y="14240" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-164, 融合 Ethernet 机柜, Row R7, 第 10 位" data-rack-id="eth-164" data-rack-type="eth" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 164 · 8 u" style="cursor:grab">
+         <title>eth-164 · 融合 Ethernet 机柜
+DC1-MH-A / Row R7 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10514" y="13324" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="10800" y="13750" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="10800" y="14240" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-176, OOB / 管理机柜, Row R7, 第 11 位" data-rack-id="oob-176" data-rack-type="oob" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="OOB 176 · 8 u" style="cursor:grab">
+         <title>oob-176 · OOB / 管理机柜
+DC1-MH-A / Row R7 / 11
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="11114" y="13324" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11400" y="13750" class="rl-box-label rl-txt" text-anchor="middle">OOB · 11</text>
+         <text x="11400" y="14240" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-205, 液冷 CDU, Row R7, 第 12 位" data-rack-id="cdu-205" data-rack-type="cdu" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 205 · 1 u" style="cursor:grab">
+         <title>cdu-205 · 液冷 CDU
+DC1-MH-A / Row R7 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11714" y="13324" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12000" y="13750" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12000" y="14240" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-207, 液冷 CDU, Row R7, 第 13 位" data-rack-id="cdu-207" data-rack-type="cdu" data-rack-row="R7" data-rack-room="DC1-MH-A" data-rack-position="13" data-rack-label="CDU 207 · 1 u" style="cursor:grab">
+         <title>cdu-207 · 液冷 CDU
+DC1-MH-A / Row R7 / 13
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12314" y="13324" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12600" y="13750" class="rl-box-label rl-txt" text-anchor="middle">CDU · 13</text>
+         <text x="12600" y="14240" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-050, GB300 NVL72 计算机柜, Row R8, 第 1 位" data-rack-id="gpu-050" data-rack-type="gpu" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 50 · 72 u" style="cursor:grab">
+         <title>gpu-050 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R8 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="14524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="14950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="15440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-051, GB300 NVL72 计算机柜, Row R8, 第 2 位" data-rack-id="gpu-051" data-rack-type="gpu" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 51 · 72 u" style="cursor:grab">
+         <title>gpu-051 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R8 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="14524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="14950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="15440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-052, GB300 NVL72 计算机柜, Row R8, 第 3 位" data-rack-id="gpu-052" data-rack-type="gpu" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 52 · 72 u" style="cursor:grab">
+         <title>gpu-052 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R8 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="14524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="14950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="15440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-053, GB300 NVL72 计算机柜, Row R8, 第 4 位" data-rack-id="gpu-053" data-rack-type="gpu" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 53 · 72 u" style="cursor:grab">
+         <title>gpu-053 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R8 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="14524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="14950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="15440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-054, GB300 NVL72 计算机柜, Row R8, 第 5 位" data-rack-id="gpu-054" data-rack-type="gpu" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 54 · 72 u" style="cursor:grab">
+         <title>gpu-054 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R8 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="14524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="14950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="15440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-055, GB300 NVL72 计算机柜, Row R8, 第 6 位" data-rack-id="gpu-055" data-rack-type="gpu" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 55 · 72 u" style="cursor:grab">
+         <title>gpu-055 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R8 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="14524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="14950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="15440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-056, GB300 NVL72 计算机柜, Row R8, 第 7 位" data-rack-id="gpu-056" data-rack-type="gpu" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 56 · 72 u" style="cursor:grab">
+         <title>gpu-056 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R8 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="14524" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="14950" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="15440" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-124, Spectrum-X 计算交换机柜, Row R8, 第 8 位" data-rack-id="spx-124" data-rack-type="spx" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 124 · 8 u" style="cursor:grab">
+         <title>spx-124 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R8 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="14524" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="14950" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="15440" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-140, Spectrum-X 计算交换机柜, Row R8, 第 9 位" data-rack-id="spx-140" data-rack-type="spx" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 140 · 8 u" style="cursor:grab">
+         <title>spx-140 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R8 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="14524" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="14950" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="15440" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-172, 融合 Ethernet 机柜, Row R8, 第 10 位" data-rack-id="eth-172" data-rack-type="eth" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 172 · 4 u" style="cursor:grab">
+         <title>eth-172 · 融合 Ethernet 机柜
+DC1-MH-A / Row R8 / 10
+11 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10814" y="14524" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="11100" y="14950" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="11100" y="15440" class="rl-box-label rl-txt" text-anchor="middle">11 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-204, 液冷 CDU, Row R8, 第 11 位" data-rack-id="cdu-204" data-rack-type="cdu" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 204 · 1 u" style="cursor:grab">
+         <title>cdu-204 · 液冷 CDU
+DC1-MH-A / Row R8 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="14524" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="14950" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="15440" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-206, 液冷 CDU, Row R8, 第 12 位" data-rack-id="cdu-206" data-rack-type="cdu" data-rack-row="R8" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 206 · 1 u" style="cursor:grab">
+         <title>cdu-206 · 液冷 CDU
+DC1-MH-A / Row R8 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="14524" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="14950" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="15440" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-057, GB300 NVL72 计算机柜, Row R9, 第 1 位" data-rack-id="gpu-057" data-rack-type="gpu" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 57 · 72 u" style="cursor:grab">
+         <title>gpu-057 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R9 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="17224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="17650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="18140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-058, GB300 NVL72 计算机柜, Row R9, 第 2 位" data-rack-id="gpu-058" data-rack-type="gpu" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 58 · 72 u" style="cursor:grab">
+         <title>gpu-058 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R9 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="17224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="17650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="18140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-059, GB300 NVL72 计算机柜, Row R9, 第 3 位" data-rack-id="gpu-059" data-rack-type="gpu" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 59 · 72 u" style="cursor:grab">
+         <title>gpu-059 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R9 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="17224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="17650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="18140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-060, GB300 NVL72 计算机柜, Row R9, 第 4 位" data-rack-id="gpu-060" data-rack-type="gpu" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 60 · 72 u" style="cursor:grab">
+         <title>gpu-060 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R9 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="17224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="17650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="18140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-061, GB300 NVL72 计算机柜, Row R9, 第 5 位" data-rack-id="gpu-061" data-rack-type="gpu" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 61 · 72 u" style="cursor:grab">
+         <title>gpu-061 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R9 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="17224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="17650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="18140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-062, GB300 NVL72 计算机柜, Row R9, 第 6 位" data-rack-id="gpu-062" data-rack-type="gpu" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 62 · 72 u" style="cursor:grab">
+         <title>gpu-062 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R9 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="17224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="17650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="18140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-063, GB300 NVL72 计算机柜, Row R9, 第 7 位" data-rack-id="gpu-063" data-rack-type="gpu" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 63 · 72 u" style="cursor:grab">
+         <title>gpu-063 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R9 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="17224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="17650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="18140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-117, Spectrum-X 计算交换机柜, Row R9, 第 8 位" data-rack-id="spx-117" data-rack-type="spx" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 117 · 8 u" style="cursor:grab">
+         <title>spx-117 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R9 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="17224" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="17650" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="18140" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-133, Spectrum-X 计算交换机柜, Row R9, 第 9 位" data-rack-id="spx-133" data-rack-type="spx" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 133 · 8 u" style="cursor:grab">
+         <title>spx-133 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R9 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="17224" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="17650" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="18140" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-165, 融合 Ethernet 机柜, Row R9, 第 10 位" data-rack-id="eth-165" data-rack-type="eth" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 165 · 8 u" style="cursor:grab">
+         <title>eth-165 · 融合 Ethernet 机柜
+DC1-MH-A / Row R9 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10814" y="17224" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="11100" y="17650" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="11100" y="18140" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-208, 液冷 CDU, Row R9, 第 11 位" data-rack-id="cdu-208" data-rack-type="cdu" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 208 · 1 u" style="cursor:grab">
+         <title>cdu-208 · 液冷 CDU
+DC1-MH-A / Row R9 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="17224" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="17650" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="18140" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-210, 液冷 CDU, Row R9, 第 12 位" data-rack-id="cdu-210" data-rack-type="cdu" data-rack-row="R9" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 210 · 1 u" style="cursor:grab">
+         <title>cdu-210 · 液冷 CDU
+DC1-MH-A / Row R9 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="17224" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="17650" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="18140" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-064, GB300 NVL72 计算机柜, Row R10, 第 1 位" data-rack-id="gpu-064" data-rack-type="gpu" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 64 · 72 u" style="cursor:grab">
+         <title>gpu-064 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R10 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="18424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="18850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="19340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-065, GB300 NVL72 计算机柜, Row R10, 第 2 位" data-rack-id="gpu-065" data-rack-type="gpu" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 65 · 72 u" style="cursor:grab">
+         <title>gpu-065 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R10 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="18424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="18850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="19340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-066, GB300 NVL72 计算机柜, Row R10, 第 3 位" data-rack-id="gpu-066" data-rack-type="gpu" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 66 · 72 u" style="cursor:grab">
+         <title>gpu-066 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R10 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="18424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="18850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="19340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-067, GB300 NVL72 计算机柜, Row R10, 第 4 位" data-rack-id="gpu-067" data-rack-type="gpu" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 67 · 72 u" style="cursor:grab">
+         <title>gpu-067 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R10 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="18424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="18850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="19340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-068, GB300 NVL72 计算机柜, Row R10, 第 5 位" data-rack-id="gpu-068" data-rack-type="gpu" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 68 · 72 u" style="cursor:grab">
+         <title>gpu-068 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R10 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="18424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="18850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="19340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-069, GB300 NVL72 计算机柜, Row R10, 第 6 位" data-rack-id="gpu-069" data-rack-type="gpu" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 69 · 72 u" style="cursor:grab">
+         <title>gpu-069 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R10 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="18424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="18850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="19340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-070, GB300 NVL72 计算机柜, Row R10, 第 7 位" data-rack-id="gpu-070" data-rack-type="gpu" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 70 · 72 u" style="cursor:grab">
+         <title>gpu-070 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R10 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="18424" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="18850" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="19340" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-125, Spectrum-X 计算交换机柜, Row R10, 第 8 位" data-rack-id="spx-125" data-rack-type="spx" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 125 · 8 u" style="cursor:grab">
+         <title>spx-125 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R10 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="18424" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="18850" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="19340" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-141, Spectrum-X 计算交换机柜, Row R10, 第 9 位" data-rack-id="spx-141" data-rack-type="spx" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 141 · 8 u" style="cursor:grab">
+         <title>spx-141 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R10 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="18424" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="18850" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="19340" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-177, OOB / 管理机柜, Row R10, 第 10 位" data-rack-id="oob-177" data-rack-type="oob" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="OOB 177 · 8 u" style="cursor:grab">
+         <title>oob-177 · OOB / 管理机柜
+DC1-MH-A / Row R10 / 10
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="10814" y="18424" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11100" y="18850" class="rl-box-label rl-txt" text-anchor="middle">OOB · 10</text>
+         <text x="11100" y="19340" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-209, 液冷 CDU, Row R10, 第 11 位" data-rack-id="cdu-209" data-rack-type="cdu" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 209 · 1 u" style="cursor:grab">
+         <title>cdu-209 · 液冷 CDU
+DC1-MH-A / Row R10 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="18424" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="18850" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="19340" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-211, 液冷 CDU, Row R10, 第 12 位" data-rack-id="cdu-211" data-rack-type="cdu" data-rack-row="R10" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 211 · 1 u" style="cursor:grab">
+         <title>cdu-211 · 液冷 CDU
+DC1-MH-A / Row R10 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="18424" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="18850" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="19340" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-071, GB300 NVL72 计算机柜, Row R11, 第 1 位" data-rack-id="gpu-071" data-rack-type="gpu" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 71 · 72 u" style="cursor:grab">
+         <title>gpu-071 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R11 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="21124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="21550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="22040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-072, GB300 NVL72 计算机柜, Row R11, 第 2 位" data-rack-id="gpu-072" data-rack-type="gpu" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 72 · 72 u" style="cursor:grab">
+         <title>gpu-072 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R11 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="21124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="21550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="22040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-073, GB300 NVL72 计算机柜, Row R11, 第 3 位" data-rack-id="gpu-073" data-rack-type="gpu" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 73 · 72 u" style="cursor:grab">
+         <title>gpu-073 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R11 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="21124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="21550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="22040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-074, GB300 NVL72 计算机柜, Row R11, 第 4 位" data-rack-id="gpu-074" data-rack-type="gpu" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 74 · 72 u" style="cursor:grab">
+         <title>gpu-074 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R11 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="21124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="21550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="22040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-075, GB300 NVL72 计算机柜, Row R11, 第 5 位" data-rack-id="gpu-075" data-rack-type="gpu" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 75 · 72 u" style="cursor:grab">
+         <title>gpu-075 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R11 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="21124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="21550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="22040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-076, GB300 NVL72 计算机柜, Row R11, 第 6 位" data-rack-id="gpu-076" data-rack-type="gpu" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 76 · 72 u" style="cursor:grab">
+         <title>gpu-076 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R11 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="21124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="21550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="22040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-077, GB300 NVL72 计算机柜, Row R11, 第 7 位" data-rack-id="gpu-077" data-rack-type="gpu" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 77 · 72 u" style="cursor:grab">
+         <title>gpu-077 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R11 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="21124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="21550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="22040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-118, Spectrum-X 计算交换机柜, Row R11, 第 8 位" data-rack-id="spx-118" data-rack-type="spx" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 118 · 8 u" style="cursor:grab">
+         <title>spx-118 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R11 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="21124" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="21550" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="22040" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-134, Spectrum-X 计算交换机柜, Row R11, 第 9 位" data-rack-id="spx-134" data-rack-type="spx" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 134 · 8 u" style="cursor:grab">
+         <title>spx-134 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R11 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="21124" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="21550" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="22040" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-166, 融合 Ethernet 机柜, Row R11, 第 10 位" data-rack-id="eth-166" data-rack-type="eth" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 166 · 8 u" style="cursor:grab">
+         <title>eth-166 · 融合 Ethernet 机柜
+DC1-MH-A / Row R11 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10814" y="21124" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="11100" y="21550" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="11100" y="22040" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-212, 液冷 CDU, Row R11, 第 11 位" data-rack-id="cdu-212" data-rack-type="cdu" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 212 · 1 u" style="cursor:grab">
+         <title>cdu-212 · 液冷 CDU
+DC1-MH-A / Row R11 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="21124" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="21550" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="22040" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-214, 液冷 CDU, Row R11, 第 12 位" data-rack-id="cdu-214" data-rack-type="cdu" data-rack-row="R11" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 214 · 1 u" style="cursor:grab">
+         <title>cdu-214 · 液冷 CDU
+DC1-MH-A / Row R11 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="21124" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="21550" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="22040" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-078, GB300 NVL72 计算机柜, Row R12, 第 1 位" data-rack-id="gpu-078" data-rack-type="gpu" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 78 · 72 u" style="cursor:grab">
+         <title>gpu-078 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R12 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="22324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="22750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="23240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-079, GB300 NVL72 计算机柜, Row R12, 第 2 位" data-rack-id="gpu-079" data-rack-type="gpu" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 79 · 72 u" style="cursor:grab">
+         <title>gpu-079 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R12 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="22324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="22750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="23240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-080, GB300 NVL72 计算机柜, Row R12, 第 3 位" data-rack-id="gpu-080" data-rack-type="gpu" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 80 · 72 u" style="cursor:grab">
+         <title>gpu-080 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R12 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="22324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="22750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="23240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-081, GB300 NVL72 计算机柜, Row R12, 第 4 位" data-rack-id="gpu-081" data-rack-type="gpu" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 81 · 72 u" style="cursor:grab">
+         <title>gpu-081 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R12 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="22324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="22750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="23240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-082, GB300 NVL72 计算机柜, Row R12, 第 5 位" data-rack-id="gpu-082" data-rack-type="gpu" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 82 · 72 u" style="cursor:grab">
+         <title>gpu-082 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R12 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="22324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="22750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="23240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-083, GB300 NVL72 计算机柜, Row R12, 第 6 位" data-rack-id="gpu-083" data-rack-type="gpu" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 83 · 72 u" style="cursor:grab">
+         <title>gpu-083 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R12 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="22324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="22750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="23240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-084, GB300 NVL72 计算机柜, Row R12, 第 7 位" data-rack-id="gpu-084" data-rack-type="gpu" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 84 · 72 u" style="cursor:grab">
+         <title>gpu-084 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R12 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="22324" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="22750" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="23240" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-126, Spectrum-X 计算交换机柜, Row R12, 第 8 位" data-rack-id="spx-126" data-rack-type="spx" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 126 · 8 u" style="cursor:grab">
+         <title>spx-126 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R12 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="22324" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="22750" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="23240" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-142, Spectrum-X 计算交换机柜, Row R12, 第 9 位" data-rack-id="spx-142" data-rack-type="spx" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 142 · 8 u" style="cursor:grab">
+         <title>spx-142 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R12 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="22324" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="22750" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="23240" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-178, OOB / 管理机柜, Row R12, 第 10 位" data-rack-id="oob-178" data-rack-type="oob" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="OOB 178 · 8 u" style="cursor:grab">
+         <title>oob-178 · OOB / 管理机柜
+DC1-MH-A / Row R12 / 10
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="10814" y="22324" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11100" y="22750" class="rl-box-label rl-txt" text-anchor="middle">OOB · 10</text>
+         <text x="11100" y="23240" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-213, 液冷 CDU, Row R12, 第 11 位" data-rack-id="cdu-213" data-rack-type="cdu" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 213 · 1 u" style="cursor:grab">
+         <title>cdu-213 · 液冷 CDU
+DC1-MH-A / Row R12 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="22324" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="22750" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="23240" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-215, 液冷 CDU, Row R12, 第 12 位" data-rack-id="cdu-215" data-rack-type="cdu" data-rack-row="R12" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 215 · 1 u" style="cursor:grab">
+         <title>cdu-215 · 液冷 CDU
+DC1-MH-A / Row R12 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="22324" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="22750" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="23240" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-085, GB300 NVL72 计算机柜, Row R13, 第 1 位" data-rack-id="gpu-085" data-rack-type="gpu" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 85 · 72 u" style="cursor:grab">
+         <title>gpu-085 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R13 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="25024" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="25450" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="25940" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-086, GB300 NVL72 计算机柜, Row R13, 第 2 位" data-rack-id="gpu-086" data-rack-type="gpu" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 86 · 72 u" style="cursor:grab">
+         <title>gpu-086 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R13 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="25024" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="25450" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="25940" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-087, GB300 NVL72 计算机柜, Row R13, 第 3 位" data-rack-id="gpu-087" data-rack-type="gpu" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 87 · 72 u" style="cursor:grab">
+         <title>gpu-087 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R13 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="25024" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="25450" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="25940" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-088, GB300 NVL72 计算机柜, Row R13, 第 4 位" data-rack-id="gpu-088" data-rack-type="gpu" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 88 · 72 u" style="cursor:grab">
+         <title>gpu-088 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R13 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="25024" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="25450" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="25940" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-089, GB300 NVL72 计算机柜, Row R13, 第 5 位" data-rack-id="gpu-089" data-rack-type="gpu" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 89 · 72 u" style="cursor:grab">
+         <title>gpu-089 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R13 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="25024" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="25450" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="25940" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-090, GB300 NVL72 计算机柜, Row R13, 第 6 位" data-rack-id="gpu-090" data-rack-type="gpu" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 90 · 72 u" style="cursor:grab">
+         <title>gpu-090 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R13 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="25024" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="25450" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="25940" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-091, GB300 NVL72 计算机柜, Row R13, 第 7 位" data-rack-id="gpu-091" data-rack-type="gpu" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 91 · 72 u" style="cursor:grab">
+         <title>gpu-091 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R13 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="25024" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="25450" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="25940" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-119, Spectrum-X 计算交换机柜, Row R13, 第 8 位" data-rack-id="spx-119" data-rack-type="spx" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 119 · 8 u" style="cursor:grab">
+         <title>spx-119 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R13 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="25024" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="25450" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="25940" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-135, Spectrum-X 计算交换机柜, Row R13, 第 9 位" data-rack-id="spx-135" data-rack-type="spx" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 135 · 8 u" style="cursor:grab">
+         <title>spx-135 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R13 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="25024" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="25450" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="25940" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-167, 融合 Ethernet 机柜, Row R13, 第 10 位" data-rack-id="eth-167" data-rack-type="eth" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 167 · 8 u" style="cursor:grab">
+         <title>eth-167 · 融合 Ethernet 机柜
+DC1-MH-A / Row R13 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10814" y="25024" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="11100" y="25450" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="11100" y="25940" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-216, 液冷 CDU, Row R13, 第 11 位" data-rack-id="cdu-216" data-rack-type="cdu" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 216 · 1 u" style="cursor:grab">
+         <title>cdu-216 · 液冷 CDU
+DC1-MH-A / Row R13 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="25024" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="25450" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="25940" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-218, 液冷 CDU, Row R13, 第 12 位" data-rack-id="cdu-218" data-rack-type="cdu" data-rack-row="R13" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 218 · 1 u" style="cursor:grab">
+         <title>cdu-218 · 液冷 CDU
+DC1-MH-A / Row R13 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="25024" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="25450" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="25940" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-092, GB300 NVL72 计算机柜, Row R14, 第 1 位" data-rack-id="gpu-092" data-rack-type="gpu" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 92 · 72 u" style="cursor:grab">
+         <title>gpu-092 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R14 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="26224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="26650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="27140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-093, GB300 NVL72 计算机柜, Row R14, 第 2 位" data-rack-id="gpu-093" data-rack-type="gpu" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 93 · 72 u" style="cursor:grab">
+         <title>gpu-093 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R14 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="26224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="26650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="27140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-094, GB300 NVL72 计算机柜, Row R14, 第 3 位" data-rack-id="gpu-094" data-rack-type="gpu" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 94 · 72 u" style="cursor:grab">
+         <title>gpu-094 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R14 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="26224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="26650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="27140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-095, GB300 NVL72 计算机柜, Row R14, 第 4 位" data-rack-id="gpu-095" data-rack-type="gpu" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 95 · 72 u" style="cursor:grab">
+         <title>gpu-095 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R14 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="26224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="26650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="27140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-096, GB300 NVL72 计算机柜, Row R14, 第 5 位" data-rack-id="gpu-096" data-rack-type="gpu" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 96 · 72 u" style="cursor:grab">
+         <title>gpu-096 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R14 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="26224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="26650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="27140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-097, GB300 NVL72 计算机柜, Row R14, 第 6 位" data-rack-id="gpu-097" data-rack-type="gpu" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 97 · 72 u" style="cursor:grab">
+         <title>gpu-097 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R14 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="26224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="26650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="27140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-098, GB300 NVL72 计算机柜, Row R14, 第 7 位" data-rack-id="gpu-098" data-rack-type="gpu" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 98 · 72 u" style="cursor:grab">
+         <title>gpu-098 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R14 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="26224" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="26650" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="27140" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-127, Spectrum-X 计算交换机柜, Row R14, 第 8 位" data-rack-id="spx-127" data-rack-type="spx" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 127 · 8 u" style="cursor:grab">
+         <title>spx-127 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R14 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="26224" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="26650" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="27140" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-143, Spectrum-X 计算交换机柜, Row R14, 第 9 位" data-rack-id="spx-143" data-rack-type="spx" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 143 · 8 u" style="cursor:grab">
+         <title>spx-143 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R14 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="26224" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="26650" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="27140" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-179, OOB / 管理机柜, Row R14, 第 10 位" data-rack-id="oob-179" data-rack-type="oob" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="OOB 179 · 8 u" style="cursor:grab">
+         <title>oob-179 · OOB / 管理机柜
+DC1-MH-A / Row R14 / 10
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="10814" y="26224" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11100" y="26650" class="rl-box-label rl-txt" text-anchor="middle">OOB · 10</text>
+         <text x="11100" y="27140" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-217, 液冷 CDU, Row R14, 第 11 位" data-rack-id="cdu-217" data-rack-type="cdu" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 217 · 1 u" style="cursor:grab">
+         <title>cdu-217 · 液冷 CDU
+DC1-MH-A / Row R14 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="26224" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="26650" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="27140" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-219, 液冷 CDU, Row R14, 第 12 位" data-rack-id="cdu-219" data-rack-type="cdu" data-rack-row="R14" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 219 · 1 u" style="cursor:grab">
+         <title>cdu-219 · 液冷 CDU
+DC1-MH-A / Row R14 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="26224" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="26650" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="27140" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-099, GB300 NVL72 计算机柜, Row R15, 第 1 位" data-rack-id="gpu-099" data-rack-type="gpu" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 99 · 72 u" style="cursor:grab">
+         <title>gpu-099 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R15 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="28924" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="29350" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="29840" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-100, GB300 NVL72 计算机柜, Row R15, 第 2 位" data-rack-id="gpu-100" data-rack-type="gpu" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 100 · 72 u" style="cursor:grab">
+         <title>gpu-100 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R15 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="28924" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="29350" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="29840" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-101, GB300 NVL72 计算机柜, Row R15, 第 3 位" data-rack-id="gpu-101" data-rack-type="gpu" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 101 · 72 u" style="cursor:grab">
+         <title>gpu-101 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R15 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="28924" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="29350" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="29840" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-102, GB300 NVL72 计算机柜, Row R15, 第 4 位" data-rack-id="gpu-102" data-rack-type="gpu" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 102 · 72 u" style="cursor:grab">
+         <title>gpu-102 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R15 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="28924" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="29350" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="29840" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-103, GB300 NVL72 计算机柜, Row R15, 第 5 位" data-rack-id="gpu-103" data-rack-type="gpu" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 103 · 72 u" style="cursor:grab">
+         <title>gpu-103 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R15 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="28924" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="29350" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="29840" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-104, GB300 NVL72 计算机柜, Row R15, 第 6 位" data-rack-id="gpu-104" data-rack-type="gpu" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 104 · 72 u" style="cursor:grab">
+         <title>gpu-104 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R15 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="28924" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="29350" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="29840" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-105, GB300 NVL72 计算机柜, Row R15, 第 7 位" data-rack-id="gpu-105" data-rack-type="gpu" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 105 · 72 u" style="cursor:grab">
+         <title>gpu-105 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R15 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="28924" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="29350" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="29840" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-120, Spectrum-X 计算交换机柜, Row R15, 第 8 位" data-rack-id="spx-120" data-rack-type="spx" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 120 · 8 u" style="cursor:grab">
+         <title>spx-120 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R15 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="28924" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="29350" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="29840" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-136, Spectrum-X 计算交换机柜, Row R15, 第 9 位" data-rack-id="spx-136" data-rack-type="spx" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 136 · 8 u" style="cursor:grab">
+         <title>spx-136 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R15 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="28924" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="29350" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="29840" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="eth-168, 融合 Ethernet 机柜, Row R15, 第 10 位" data-rack-id="eth-168" data-rack-type="eth" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Eth 168 · 8 u" style="cursor:grab">
+         <title>eth-168 · 融合 Ethernet 机柜
+DC1-MH-A / Row R15 / 10
+22 kW · 18U · Air
+92 converged switches (CI/HPS/Control) at 8/rack</title>
+         <rect x="10814" y="28924" width="572" height="1152" rx="24" fill="#9d93e6" class="rl-cell"/>
+         <text x="11100" y="29350" class="rl-box-label rl-txt" text-anchor="middle">Eth · 10</text>
+         <text x="11100" y="29840" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-220, 液冷 CDU, Row R15, 第 11 位" data-rack-id="cdu-220" data-rack-type="cdu" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 220 · 1 u" style="cursor:grab">
+         <title>cdu-220 · 液冷 CDU
+DC1-MH-A / Row R15 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="28924" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="29350" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="29840" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-222, 液冷 CDU, Row R15, 第 12 位" data-rack-id="cdu-222" data-rack-type="cdu" data-rack-row="R15" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 222 · 1 u" style="cursor:grab">
+         <title>cdu-222 · 液冷 CDU
+DC1-MH-A / Row R15 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="28924" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="29350" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="29840" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-106, GB300 NVL72 计算机柜, Row R16, 第 1 位" data-rack-id="gpu-106" data-rack-type="gpu" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="NVL72 106 · 72 u" style="cursor:grab">
+         <title>gpu-106 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R16 / 1
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="5414" y="30124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="5700" y="30550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 1</text>
+         <text x="5700" y="31040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-107, GB300 NVL72 计算机柜, Row R16, 第 2 位" data-rack-id="gpu-107" data-rack-type="gpu" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="NVL72 107 · 72 u" style="cursor:grab">
+         <title>gpu-107 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R16 / 2
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6014" y="30124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6300" y="30550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 2</text>
+         <text x="6300" y="31040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-108, GB300 NVL72 计算机柜, Row R16, 第 3 位" data-rack-id="gpu-108" data-rack-type="gpu" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="NVL72 108 · 72 u" style="cursor:grab">
+         <title>gpu-108 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R16 / 3
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="6614" y="30124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="6900" y="30550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 3</text>
+         <text x="6900" y="31040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-109, GB300 NVL72 计算机柜, Row R16, 第 4 位" data-rack-id="gpu-109" data-rack-type="gpu" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="NVL72 109 · 72 u" style="cursor:grab">
+         <title>gpu-109 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R16 / 4
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7214" y="30124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="7500" y="30550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 4</text>
+         <text x="7500" y="31040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-110, GB300 NVL72 计算机柜, Row R16, 第 5 位" data-rack-id="gpu-110" data-rack-type="gpu" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="NVL72 110 · 72 u" style="cursor:grab">
+         <title>gpu-110 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R16 / 5
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="7814" y="30124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8100" y="30550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 5</text>
+         <text x="8100" y="31040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-111, GB300 NVL72 计算机柜, Row R16, 第 6 位" data-rack-id="gpu-111" data-rack-type="gpu" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="NVL72 111 · 72 u" style="cursor:grab">
+         <title>gpu-111 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R16 / 6
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="8414" y="30124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="8700" y="30550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 6</text>
+         <text x="8700" y="31040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="gpu-112, GB300 NVL72 计算机柜, Row R16, 第 7 位" data-rack-id="gpu-112" data-rack-type="gpu" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="NVL72 112 · 72 u" style="cursor:grab">
+         <title>gpu-112 · GB300 NVL72 计算机柜
+DC1-MH-A / Row R16 / 7
+136 kW · 42U · Liquid
+14 racks per physical HAC · RA Appendix F</title>
+         <rect x="9014" y="30124" width="572" height="1152" rx="24" fill="#8bcb45" class="rl-cell"/>
+         <text x="9300" y="30550" class="rl-box-label rl-txt" text-anchor="middle">NVL · 7</text>
+         <text x="9300" y="31040" class="rl-box-label rl-txt" text-anchor="middle">136 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-128, Spectrum-X 计算交换机柜, Row R16, 第 8 位" data-rack-id="spx-128" data-rack-type="spx" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 128 · 8 u" style="cursor:grab">
+         <title>spx-128 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R16 / 8
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="9614" y="30124" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="30550" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="9900" y="31040" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-144, Spectrum-X 计算交换机柜, Row R16, 第 9 位" data-rack-id="spx-144" data-rack-type="spx" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 144 · 8 u" style="cursor:grab">
+         <title>spx-144 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R16 / 9
+22 kW · 18U · Air
+256 compute leaf switches at 8/rack · RA density / project grouping</title>
+         <rect x="10214" y="30124" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="30550" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="10500" y="31040" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="oob-180, OOB / 管理机柜, Row R16, 第 10 位" data-rack-id="oob-180" data-rack-type="oob" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="OOB 180 · 8 u" style="cursor:grab">
+         <title>oob-180 · OOB / 管理机柜
+DC1-MH-A / Row R16 / 10
+6 kW · 12U · Air
+80 external OOB switches (Mgmt Leaf/Spine/Core/Border) · in-rack TOR counted in GPU racks</title>
+         <rect x="10814" y="30124" width="572" height="1152" rx="24" fill="#ffc46b" class="rl-cell"/>
+         <text x="11100" y="30550" class="rl-box-label rl-txt" text-anchor="middle">OOB · 10</text>
+         <text x="11100" y="31040" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-221, 液冷 CDU, Row R16, 第 11 位" data-rack-id="cdu-221" data-rack-type="cdu" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="CDU 221 · 1 u" style="cursor:grab">
+         <title>cdu-221 · 液冷 CDU
+DC1-MH-A / Row R16 / 11
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="11414" y="30124" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="11700" y="30550" class="rl-box-label rl-txt" text-anchor="middle">CDU · 11</text>
+         <text x="11700" y="31040" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="cdu-223, 液冷 CDU, Row R16, 第 12 位" data-rack-id="cdu-223" data-rack-type="cdu" data-rack-row="R16" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="CDU 223 · 1 u" style="cursor:grab">
+         <title>cdu-223 · 液冷 CDU
+DC1-MH-A / Row R16 / 12
+0 kW · 8U · LiquidSupport
+4 × 1.3MW In-Row CDU per HAC, 1+1 · RA Appendix F</title>
+         <rect x="12014" y="30124" width="572" height="1152" rx="24" fill="#4fdee3" class="rl-cell"/>
+         <text x="12300" y="30550" class="rl-box-label rl-txt" text-anchor="middle">CDU · 12</text>
+         <text x="12300" y="31040" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-145, Spectrum-X 计算交换机柜, Row R17, 第 1 位" data-rack-id="spx-145" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="Sp-X 145 · 8 u" style="cursor:grab">
+         <title>spx-145 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 1
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="4214" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="4500" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 1</text>
+         <text x="4500" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-146, Spectrum-X 计算交换机柜, Row R17, 第 2 位" data-rack-id="spx-146" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="Sp-X 146 · 8 u" style="cursor:grab">
+         <title>spx-146 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 2
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="4814" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="5100" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 2</text>
+         <text x="5100" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-147, Spectrum-X 计算交换机柜, Row R17, 第 3 位" data-rack-id="spx-147" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="Sp-X 147 · 8 u" style="cursor:grab">
+         <title>spx-147 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 3
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="5414" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="5700" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 3</text>
+         <text x="5700" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-148, Spectrum-X 计算交换机柜, Row R17, 第 4 位" data-rack-id="spx-148" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="Sp-X 148 · 8 u" style="cursor:grab">
+         <title>spx-148 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 4
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="6014" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="6300" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 4</text>
+         <text x="6300" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-149, Spectrum-X 计算交换机柜, Row R17, 第 5 位" data-rack-id="spx-149" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="Sp-X 149 · 8 u" style="cursor:grab">
+         <title>spx-149 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 5
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="6614" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="6900" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 5</text>
+         <text x="6900" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-150, Spectrum-X 计算交换机柜, Row R17, 第 6 位" data-rack-id="spx-150" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="Sp-X 150 · 8 u" style="cursor:grab">
+         <title>spx-150 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 6
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="7214" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="7500" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 6</text>
+         <text x="7500" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-151, Spectrum-X 计算交换机柜, Row R17, 第 7 位" data-rack-id="spx-151" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="Sp-X 151 · 8 u" style="cursor:grab">
+         <title>spx-151 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 7
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="7814" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="8100" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 7</text>
+         <text x="8100" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-152, Spectrum-X 计算交换机柜, Row R17, 第 8 位" data-rack-id="spx-152" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="Sp-X 152 · 8 u" style="cursor:grab">
+         <title>spx-152 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 8
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="8414" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="8700" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 8</text>
+         <text x="8700" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-153, Spectrum-X 计算交换机柜, Row R17, 第 9 位" data-rack-id="spx-153" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="9" data-rack-label="Sp-X 153 · 8 u" style="cursor:grab">
+         <title>spx-153 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 9
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="9014" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9300" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 9</text>
+         <text x="9300" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-154, Spectrum-X 计算交换机柜, Row R17, 第 10 位" data-rack-id="spx-154" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="10" data-rack-label="Sp-X 154 · 8 u" style="cursor:grab">
+         <title>spx-154 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 10
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="9614" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="9900" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 10</text>
+         <text x="9900" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-155, Spectrum-X 计算交换机柜, Row R17, 第 11 位" data-rack-id="spx-155" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="11" data-rack-label="Sp-X 155 · 8 u" style="cursor:grab">
+         <title>spx-155 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 11
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="10214" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="10500" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 11</text>
+         <text x="10500" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-156, Spectrum-X 计算交换机柜, Row R17, 第 12 位" data-rack-id="spx-156" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="12" data-rack-label="Sp-X 156 · 8 u" style="cursor:grab">
+         <title>spx-156 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 12
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="10814" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="11100" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 12</text>
+         <text x="11100" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-157, Spectrum-X 计算交换机柜, Row R17, 第 13 位" data-rack-id="spx-157" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="13" data-rack-label="Sp-X 157 · 8 u" style="cursor:grab">
+         <title>spx-157 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 13
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="11414" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="11700" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 13</text>
+         <text x="11700" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-158, Spectrum-X 计算交换机柜, Row R17, 第 14 位" data-rack-id="spx-158" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="14" data-rack-label="Sp-X 158 · 8 u" style="cursor:grab">
+         <title>spx-158 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 14
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="12014" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="12300" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 14</text>
+         <text x="12300" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-159, Spectrum-X 计算交换机柜, Row R17, 第 15 位" data-rack-id="spx-159" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="15" data-rack-label="Sp-X 159 · 8 u" style="cursor:grab">
+         <title>spx-159 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 15
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="12614" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="12900" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 15</text>
+         <text x="12900" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spx-160, Spectrum-X 计算交换机柜, Row R17, 第 16 位" data-rack-id="spx-160" data-rack-type="spx" data-rack-row="R17" data-rack-room="DC1-MH-A" data-rack-position="16" data-rack-label="Sp-X 160 · 8 u" style="cursor:grab">
+         <title>spx-160 · Spectrum-X 计算交换机柜
+DC1-MH-A / Row R17 / 16
+22 kW · 18U · Air
+128 compute spines at 8/rack · two-tier RD Core Pod placement</title>
+         <rect x="13214" y="32824" width="572" height="1152" rx="24" fill="#91bdff" class="rl-cell"/>
+         <text x="13500" y="33250" class="rl-box-label rl-txt" text-anchor="middle">SpX · 16</text>
+         <text x="13500" y="33740" class="rl-box-label rl-txt" text-anchor="middle">22 kW</text>
+      </g><g tabindex="0" role="button" aria-label="core-183, Core Pod / Spine 机柜, Row R18, 第 1 位" data-rack-id="core-183" data-rack-type="core" data-rack-row="R18" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="Core 183 · 4 u" style="cursor:grab">
+         <title>core-183 · Core Pod / Spine 机柜
+DC1-MH-A / Row R18 / 1
+6 kW · 18U · Air
+4 core entities: 0 super-spine + 0 shared core + 4 border (no duplicate core)</title>
+         <rect x="8714" y="34024" width="572" height="1152" rx="24" fill="#a8b4c7" class="rl-cell"/>
+         <text x="9000" y="34450" class="rl-box-label rl-txt" text-anchor="middle">Core · 1</text>
+         <text x="9000" y="34940" class="rl-box-label rl-txt" text-anchor="middle">6 kW</text>
+      </g><g tabindex="0" role="button" aria-label="hps-184, HPS 服务器机柜, Row R19, 第 1 位" data-rack-id="hps-184" data-rack-type="hps" data-rack-row="R19" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="HPS 184 · 16 u" style="cursor:grab">
+         <title>hps-184 · HPS 服务器机柜
+DC1-MH-A / Row R19 / 1
+20 kW · 8U · Air
+64 HPS servers at 16/rack (editable planning density)</title>
+         <rect x="6614" y="36724" width="572" height="1152" rx="24" fill="#ff9c6e" class="rl-cell"/>
+         <text x="6900" y="37150" class="rl-box-label rl-txt" text-anchor="middle">HPS · 1</text>
+         <text x="6900" y="37640" class="rl-box-label rl-txt" text-anchor="middle">20 kW</text>
+      </g><g tabindex="0" role="button" aria-label="hps-185, HPS 服务器机柜, Row R19, 第 2 位" data-rack-id="hps-185" data-rack-type="hps" data-rack-row="R19" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="HPS 185 · 16 u" style="cursor:grab">
+         <title>hps-185 · HPS 服务器机柜
+DC1-MH-A / Row R19 / 2
+20 kW · 8U · Air
+64 HPS servers at 16/rack (editable planning density)</title>
+         <rect x="7214" y="36724" width="572" height="1152" rx="24" fill="#ff9c6e" class="rl-cell"/>
+         <text x="7500" y="37150" class="rl-box-label rl-txt" text-anchor="middle">HPS · 2</text>
+         <text x="7500" y="37640" class="rl-box-label rl-txt" text-anchor="middle">20 kW</text>
+      </g><g tabindex="0" role="button" aria-label="hps-186, HPS 服务器机柜, Row R19, 第 3 位" data-rack-id="hps-186" data-rack-type="hps" data-rack-row="R19" data-rack-room="DC1-MH-A" data-rack-position="3" data-rack-label="HPS 186 · 16 u" style="cursor:grab">
+         <title>hps-186 · HPS 服务器机柜
+DC1-MH-A / Row R19 / 3
+20 kW · 8U · Air
+64 HPS servers at 16/rack (editable planning density)</title>
+         <rect x="7814" y="36724" width="572" height="1152" rx="24" fill="#ff9c6e" class="rl-cell"/>
+         <text x="8100" y="37150" class="rl-box-label rl-txt" text-anchor="middle">HPS · 3</text>
+         <text x="8100" y="37640" class="rl-box-label rl-txt" text-anchor="middle">20 kW</text>
+      </g><g tabindex="0" role="button" aria-label="hps-187, HPS 服务器机柜, Row R19, 第 4 位" data-rack-id="hps-187" data-rack-type="hps" data-rack-row="R19" data-rack-room="DC1-MH-A" data-rack-position="4" data-rack-label="HPS 187 · 16 u" style="cursor:grab">
+         <title>hps-187 · HPS 服务器机柜
+DC1-MH-A / Row R19 / 4
+20 kW · 8U · Air
+64 HPS servers at 16/rack (editable planning density)</title>
+         <rect x="8414" y="36724" width="572" height="1152" rx="24" fill="#ff9c6e" class="rl-cell"/>
+         <text x="8700" y="37150" class="rl-box-label rl-txt" text-anchor="middle">HPS · 4</text>
+         <text x="8700" y="37640" class="rl-box-label rl-txt" text-anchor="middle">20 kW</text>
+      </g><g tabindex="0" role="button" aria-label="app-188, 其他服务器 / Data Lake 机柜, Row R19, 第 5 位" data-rack-id="app-188" data-rack-type="app" data-rack-row="R19" data-rack-room="DC1-MH-A" data-rack-position="5" data-rack-label="CPU / misc 188 · 16 u" style="cursor:grab">
+         <title>app-188 · 其他服务器 / Data Lake 机柜
+DC1-MH-A / Row R19 / 5
+18 kW · 8U · Air
+64 other servers at 8/rack (editable planning density)</title>
+         <rect x="9014" y="36724" width="572" height="1152" rx="24" fill="#d0aaef" class="rl-cell"/>
+         <text x="9300" y="37150" class="rl-box-label rl-txt" text-anchor="middle">CPU · 5</text>
+         <text x="9300" y="37640" class="rl-box-label rl-txt" text-anchor="middle">18 kW</text>
+      </g><g tabindex="0" role="button" aria-label="app-189, 其他服务器 / Data Lake 机柜, Row R19, 第 6 位" data-rack-id="app-189" data-rack-type="app" data-rack-row="R19" data-rack-room="DC1-MH-A" data-rack-position="6" data-rack-label="CPU / misc 189 · 16 u" style="cursor:grab">
+         <title>app-189 · 其他服务器 / Data Lake 机柜
+DC1-MH-A / Row R19 / 6
+18 kW · 8U · Air
+64 other servers at 8/rack (editable planning density)</title>
+         <rect x="9614" y="36724" width="572" height="1152" rx="24" fill="#d0aaef" class="rl-cell"/>
+         <text x="9900" y="37150" class="rl-box-label rl-txt" text-anchor="middle">CPU · 6</text>
+         <text x="9900" y="37640" class="rl-box-label rl-txt" text-anchor="middle">18 kW</text>
+      </g><g tabindex="0" role="button" aria-label="app-190, 其他服务器 / Data Lake 机柜, Row R19, 第 7 位" data-rack-id="app-190" data-rack-type="app" data-rack-row="R19" data-rack-room="DC1-MH-A" data-rack-position="7" data-rack-label="CPU / misc 190 · 16 u" style="cursor:grab">
+         <title>app-190 · 其他服务器 / Data Lake 机柜
+DC1-MH-A / Row R19 / 7
+18 kW · 8U · Air
+64 other servers at 8/rack (editable planning density)</title>
+         <rect x="10214" y="36724" width="572" height="1152" rx="24" fill="#d0aaef" class="rl-cell"/>
+         <text x="10500" y="37150" class="rl-box-label rl-txt" text-anchor="middle">CPU · 7</text>
+         <text x="10500" y="37640" class="rl-box-label rl-txt" text-anchor="middle">18 kW</text>
+      </g><g tabindex="0" role="button" aria-label="app-191, 其他服务器 / Data Lake 机柜, Row R19, 第 8 位" data-rack-id="app-191" data-rack-type="app" data-rack-row="R19" data-rack-room="DC1-MH-A" data-rack-position="8" data-rack-label="CPU / misc 191 · 16 u" style="cursor:grab">
+         <title>app-191 · 其他服务器 / Data Lake 机柜
+DC1-MH-A / Row R19 / 8
+18 kW · 8U · Air
+64 other servers at 8/rack (editable planning density)</title>
+         <rect x="10814" y="36724" width="572" height="1152" rx="24" fill="#d0aaef" class="rl-cell"/>
+         <text x="11100" y="37150" class="rl-box-label rl-txt" text-anchor="middle">CPU · 8</text>
+         <text x="11100" y="37640" class="rl-box-label rl-txt" text-anchor="middle">18 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spare-224, 预留机柜 / 扩容位, Row R20, 第 1 位" data-rack-id="spare-224" data-rack-type="spare" data-rack-row="R20" data-rack-room="DC1-MH-A" data-rack-position="1" data-rack-label="Reserve 224 · 1 u" style="cursor:grab">
+         <title>spare-224 · 预留机柜 / 扩容位
+DC1-MH-A / Row R20 / 1
+0 kW · 0U · Air
+Expansion positions · project reserve, not unallocated BOM items</title>
+         <rect x="8414" y="37924" width="572" height="1152" rx="24" fill="#5b6c7b" class="rl-cell"/>
+         <text x="8700" y="38350" class="rl-box-label rl-txt" text-anchor="middle">· · 1</text>
+         <text x="8700" y="38840" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><g tabindex="0" role="button" aria-label="spare-225, 预留机柜 / 扩容位, Row R20, 第 2 位" data-rack-id="spare-225" data-rack-type="spare" data-rack-row="R20" data-rack-room="DC1-MH-A" data-rack-position="2" data-rack-label="Reserve 225 · 1 u" style="cursor:grab">
+         <title>spare-225 · 预留机柜 / 扩容位
+DC1-MH-A / Row R20 / 2
+0 kW · 0U · Air
+Expansion positions · project reserve, not unallocated BOM items</title>
+         <rect x="9014" y="37924" width="572" height="1152" rx="24" fill="#5b6c7b" class="rl-cell"/>
+         <text x="9300" y="38350" class="rl-box-label rl-txt" text-anchor="middle">· · 2</text>
+         <text x="9300" y="38840" class="rl-box-label rl-txt" text-anchor="middle">0 kW</text>
+      </g><text x="1600" y="40400" class="rl-dim rl-txt">布局校验通过 → LAYOUT OK · GPU 112 / 112 · CDU 32 · 行归一化与几何检查由 Rack Layout 模型完成</text></svg>

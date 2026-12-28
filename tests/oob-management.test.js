@@ -1,0 +1,61 @@
+'use strict';
+const assert = require('node:assert/strict');
+for (const file of ['xlsx-writer.js', 'materials.js', 'engine.js', 'architecture.js', 'engine-ib.js', 'topology-catalog.js', 'topology-engine.js', 'link-calc-document.js']) require(`../js/${file}`);
+for (const [name, engine] of [['roce', BOMEngine], ['ib', BOMEngineIB]]) {
+  const r = engine.calculate({ racks: 112, hpsServers: 64, includeOptics: true, includeCabling: true });
+  const p = r.oob.managementPlan;
+  assert.equal(p.serverLeafQty, 6, `${name}: server-facing SN2201 uses no more than 36 ports per leaf`);
+  assert.ok(p.hpsPorts + p.objectAndControlPorts <= p.serverLeafQty * 36);
+  assert.equal(p.switchLeafQty, 0, 'OOB-for-OOB switch management must not buy new leafs');
+  assert.equal(p.oobForOobRequired, false);
+  assert.equal(p.uplinkLinks, 12);
+  assert.equal(p.uplinkOptics, 24);
+  assert.equal(r.oob.oobForOob, 0);
+  assert.equal(r.oob.oobForOobOptics, 0);
+  const hardware = r.bom.items.filter((item) => item.category === 'N5' && /管理Leaf/.test(item.model));
+  assert.equal(hardware.filter((item) => item.unit === '台').length, 1);
+  assert.equal(hardware.filter((item) => item.unit === '台')[0].qty, 6);
+  assert.equal(r.bom.items.some((item) => /NVIDIA .*OOB for OOB/.test(item.model)), false);
+  const optics = r.bom.items.filter((item) => item.lineSpec?.segment === 'oob-mgmt-spine-100g');
+  assert.equal(optics.length, 2);
+  optics.forEach((item) => { assert.equal(item.qty, 12); assert.equal(item.lineSpec.opn, '980-9I042-00C000'); });
+  assert.equal(r.stats.totalOptics, r.bom.items.filter((item) => item.unit === '个' && (!item.lineSpec || item.lineSpec.kind === 'transceiver') && !/分支|Breakout/.test(item.model) && !/patch panel/i.test(item.model)).reduce((n, item) => n + item.qty, 0));
+  const expectedDownlinks = name === 'roce' ? 192 : 202;
+  assert.equal(p.downlinkPorts, expectedDownlinks);
+  const downlink = r.bom.items.find((item) => item.lineSpec?.segment === 'oob-server-management' && item.lineSpec.kind === 'cable');
+  assert.equal(downlink.qty, expectedDownlinks);
+  assert.match(downlink.model, /RJ45/);
+  assert.equal(r.bom.items.filter((item) => item.model.includes('Cat6/6A')).reduce((sum, item) => sum + item.qty, 0), name === 'roce' ? 8134 : 7913, 'Copper allocation must preserve the original total');
+  const bundles = Materials.organizeLinkRows(r.bom.groups);
+  const down = bundles.find((group) => group.linkGroupKey === 'oob|oob-server-management');
+  const up = bundles.find((group) => group.linkGroupKey === 'oob|oob-mgmt-spine-100g');
+  assert.equal(down.items[0].lineSpec.kind, 'switch');
+  assert.equal(down.items[0].qty, 6);
+  assert.match(down.items[1].model, /RJ45/);
+  assert.deepEqual(up.items.map((item) => item.qty), [12, 12, 12]);
+  assert.ok(bundles.indexOf(down) < bundles.indexOf(up), 'Server management device/downlink must not be left behind the uplink as a legacy pseudo-group');
+  const graph = TopologyEngine.fromResult(r);
+  assert.equal(graph.nodes.find((node) => node.id === 'server-mgmt-leaf').qty, 6);
+  assert.equal(graph.nodes.some((node) => node.id === 'switch-mgmt-leaf' || node.id === 'oob-for-oob'), false);
+  assert.equal(graph.links.some((link) => link.id === 'switch-mgmt-spine' || link.id === 'oob-for-oob-firewall' || link.target === 'switch-mgmt-leaf'), false);
+  const standardManagement = graph.links.filter((link) => link.source === 'ci-leaf' && link.kind === 'management')[0];
+  assert.ok(standardManagement);
+  assert.equal(standardManagement.target, 'oob-core');
+  const sheet = LinkCalcDocument.buildSheet(r, 'zh');
+  const entryRows = sheet.rows.filter((row) => row[0]?.value === 'N5' && row[1]?.value === 'oob-mgmt-spine-100g');
+  assert.equal(entryRows.length, 3);
+  entryRows.forEach((row) => assert.equal(row[10].value, 12));
+  console.log(`PASS ${name}: 36-port server leaf limit =6; no OOB-for-OOB; 12 links / 24 optic modules`);
+}
+
+const noServers = BOMEngine.calculate({ racks: 112, hpsServers: 0, appServerGroups: [] });
+assert.equal(noServers.oob.managementPlan.serverLeafQty, 0);
+const empty = TopologyEngine.fromResult(noServers);
+assert.equal(empty.nodes.some((node) => node.id === 'server-mgmt-leaf'), false);
+assert.equal(empty.links.some((link) => link.id === 'server-mgmt-spine' || link.id === 'hps-server-mgmt' || link.id === 'objcp-server-mgmt' || link.id === 'switch-mgmt-spine'), false);
+console.log('PASS zero-server inputs generate no empty management leafs or dangling links');
+
+const hundred = BOMEngine.calculate({ racks: 112, hpsServers: 64, appServerGroups: [{ form: '100Gx2', qty: 64 }] });
+hundred.bom.items.filter((item) => item.lineSpec?.deviceKey === 'app-server-100')
+  .forEach((item) => { assert.equal(item.lineSpec.opn, '980-9I149-00CS00'); assert.match(item.model, /MMA1B00-C100D/); });
+console.log('PASS server-side 100G model/OPN mapping retained');

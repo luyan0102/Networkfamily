@@ -1,0 +1,10 @@
+[Unit]
+Description=Run NetworkFamily TACACS+ log collector every minute
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=60s
+Unit=nf-tacacs-collector.service
+
+[Install]
+WantedBy=timers.target
