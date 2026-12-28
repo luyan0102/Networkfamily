@@ -1183,8 +1183,9 @@ body.bom-fullscreen-open { overflow: hidden; }
 .architecture-primary-controls { display:flex; justify-content:flex-end; margin: -9px 0 13px; }
 @media(max-width:760px) { .architecture-primary-controls { justify-content:flex-start; margin:0 0 12px; flex-wrap:wrap; } }
 @media (max-width:760px) {
-  .project-nav-items { width:100%; }
-  .project-nav-items button { flex:1; min-height:44px; padding:7px 9px; }
+  .project-nav-items { width:100%; flex-wrap:nowrap; overflow-x:auto; padding-bottom:4px; }
+  .project-nav-items button { flex:0 0 auto; min-height:44px; padding:7px 9px; white-space:nowrap; }
+  .project-nav-items button small { display:none; }
   .project-context { display:none; }
 }
 

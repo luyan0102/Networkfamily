@@ -35,41 +35,55 @@
   }
 
   // ---- Progress data ----
-  function localBomCount() { try { return global.BomVersions?.list?.().versions?.length || 0; } catch (error) { return 0; } }
+  function localBomCount() {
+    if (online() && state.projectId) return 0;
+    try { return global.BomVersions?.list?.().versions?.length || 0; } catch (error) { return 0; }
+  }
   function localProjectCount() { try { return global.ProjectStore?.list?.().records?.length || 0; } catch (error) { return 0; } }
+
+  const STAGE_LABELS = { planning: '规划中', implementation: '实施中', delivery: '实施交付', operations: '运维中' };
+  function stageLabel(value) { return STAGE_LABELS[value] || value || ''; }
 
   async function refresh() {
     if (!online() || !NF.api?.get) {
       state.projects = []; state.projectId = ''; state.projectStage = ''; state.versions = []; state.plans = []; render(); return;
     }
+    const authProject = NF.auth.getProject?.();
     state.loading = true; state.error = '';
+    state.versions = []; state.plans = []; state.projects = []; state.projectStage = '';
     try {
-      const list = await NF.api.get('/ops/projects').catch(() => ({ items: [] }));
+      const list = await NF.api.get('/ops/projects');
       state.projects = Array.isArray(list?.items) ? list.items : [];
-      const project = NF.auth.getProject?.();
+      const project = authProject || NF.auth.getProject?.();
       state.projectId = project?.id || '';
       const row = state.projects.find((p) => String(p.id) === String(state.projectId));
       state.projectStage = row?.stage || '';
       const tasks = [];
       if (project?.id) {
-        if (hasPerm('design:access')) tasks.push(NF.api.get(`/projects/${encodeURIComponent(project.id)}/project-versions`).then((r) => { state.versions = Array.isArray(r?.items) ? r.items : []; }).catch(() => { state.versions = []; }));
-        if (hasPerm('delivery:access')) tasks.push(NF.api.get(`/projects/${encodeURIComponent(project.id)}/connection-plans`).then((r) => { state.plans = Array.isArray(r?.items) ? r.items : []; }).catch(() => { state.plans = []; }));
+        if (hasPerm('design:access')) tasks.push(NF.api.get(`/projects/${encodeURIComponent(project.id)}/project-versions`).then((r) => { state.versions = Array.isArray(r?.items) ? r.items : []; }));
+        if (hasPerm('delivery:access')) tasks.push(NF.api.get(`/projects/${encodeURIComponent(project.id)}/connection-plans`).then((r) => { state.plans = Array.isArray(r?.items) ? r.items : []; }));
       }
-      await Promise.all(tasks);
-    } catch (error) { state.error = error.message || '读取项目进度失败'; }
-    finally { state.loading = false; render(); }
+      const results = await Promise.allSettled(tasks);
+      const failure = results.find((result) => result.status === 'rejected');
+      if (failure) state.error = `读取项目进度失败：${failure.reason?.message || '项目版本或连接计划暂时不可用'}。`;
+    } catch (error) {
+      const project = authProject || NF.auth.getProject?.();
+      state.projectId = project?.id || '';
+      state.projects = project ? [{ id: project.id, name: project.name || project.code || project.id, code: project.code || '' }] : [];
+      state.error = `项目列表暂时无法加载：${error.message || '网络错误'}。${project ? `项目「${project.name || project.code || project.id}」仍保留，可继续操作。` : '请检查网络后刷新。'}`;
+    } finally { state.loading = false; render(); }
   }
 
   function buildSteps() {
     const bomCount = localBomCount();
     const localProjects = localProjectCount();
-    const designDone = state.versions.length > 0 || localProjects > 0;
+    const designDone = state.versions.length > 0 || (!online() && localProjects > 0);
     const operations = state.projectStage === 'operations';
     const deliveryStarted = state.plans.length > 0;
     const canDelivery = hasPerm('delivery:access');
     const steps = [
       { key: 'bom', index: '1', title: 'BOM 测算', desc: '确认网络方案和设备数量，冻结 BOM 版本', done: bomCount > 0, available: hasPerm('bom:access'), action: 'bom', hint: bomCount > 0 ? `已有 ${bomCount} 个 BOM 版本` : '默认参数已可用，直接查看结果并冻结即可' },
-      { key: 'rack', index: '2', title: '设计规划', desc: '选择 BOM 来源 → 生成推荐落位 → 保存项目 / 六表快照', done: designDone, available: hasPerm('design:access'), action: 'rack', hint: designDone ? `已有 ${state.versions.length} 个云端项目版本` : '选择 BOM 来源后生成推荐落位并保存' },
+      { key: 'rack', index: '2', title: '设计规划', desc: '选择 BOM 来源 → 生成推荐落位 → 保存项目 / 六表快照', done: designDone, available: hasPerm('design:access'), action: 'rack', hint: designDone ? (state.versions.length ? `已有 ${state.versions.length} 个云端项目版本` : (localProjects > 0 ? `已有 ${localProjects} 个本机草稿` : '已有可用的本地设计草稿')) : '选择 BOM 来源后生成推荐落位并保存' },
       { key: 'delivery', index: '3', title: '实施交付', desc: '端接表发布与确认 → 部署实施 → SN / 登录检查', done: operations, available: canDelivery, action: 'delivery', hint: operations ? '项目已进入运维阶段' : (deliveryStarted ? `已有 ${state.plans.length} 个连接计划待继续` : '需要管理员先授予实施交付权限') },
       { key: 'ops', index: '4', title: '项目运维', desc: '监控大屏、告警处置、拓扑视图指引', done: operations, available: hasPerm('ops:access'), action: 'ops', hint: operations ? '运维入口已开放' : '所有登录用户可用；建议完成实施交付后再正式使用' }
     ];
@@ -80,34 +94,80 @@
     return steps.find((step) => !step.done && step.key !== 'ops') || steps.find((step) => step.key === 'ops') || steps[0] || null;
   }
 
+  function openImport() {
+    if (!hasPerm('design:access')) { toast('当前账号只有项目运维权限，请让管理员开通设计权限', true); return; }
+    go('rack');
+    let attempts = 0;
+    const openThird = () => {
+      const button = document.querySelector('#bomSourceHub [data-bsh-action="open-third"]');
+      if (button) { button.click(); return; }
+      attempts += 1;
+      if (attempts < 40) global.setTimeout(openThird, 50);
+    };
+    global.setTimeout(openThird, 50);
+  }
+
+  function openLibrary() { state.showLibrary = !state.showLibrary; render(); }
+
+  function chooseCloudProject(id) {
+    const project = state.projects.find((item) => String(item.id) === String(id));
+    if (!project) return;
+    NF.auth?.setProject?.(project);
+    state.projectId = project.id; state.projectStage = project.stage || ''; state.showLibrary = false;
+    state.notice = `已切换到项目「${project.name || project.code || project.id}」`;
+    refresh();
+  }
+
+  function openLocalProject(id) {
+    if (!id) return;
+    try {
+      go('rack');
+      global.RackLayoutStudio?.loadProject?.(id);
+    } catch (error) { state.error = error.message || '打开本地草稿失败'; render(); }
+  }
+
   function render() {
     const root = document.getElementById('homeRoot'); if (!root) return;
     const steps = buildSteps();
     const next = nextStep(steps);
     const project = state.projects.find((p) => String(p.id) === String(state.projectId)) || NF.auth?.getProject?.();
-    const projectOptions = ['<option value="">未选择云端项目</option>', ...state.projects.map((p) => `<option value="${esc(p.id)}"${String(p.id) === String(state.projectId) ? ' selected' : ''}>${esc(p.name || p.code || p.id)}${p.stage ? ` · ${esc(p.stage)}` : ''}</option>`)].join('');
-    const cards = steps.map((step) => `<article class="hw-step${step.done ? ' is-done' : ''}" data-hw-step="${esc(step.key)}">
-      <div class="hw-step-head"><span class="hw-step-no">${esc(step.index)}</span><span class="hw-badge${step.done ? ' ok' : ''}">${step.done ? '已完成' : '待完成'}</span></div>
-      <h3>${esc(step.title)}</h3><p>${esc(step.desc)}</p><small>${esc(step.hint || '')}</small>
-      <button class="btn ${step.done ? '' : 'btn-primary'} btn-small" type="button" data-hw-go="${esc(step.action)}">${step.done ? '查看' : '进入这一步'}</button>
-    </article>`).join('');
-    root.innerHTML = `<section class="hw-hero">
-      <div><span class="eyebrow">WORKBENCH · 四步项目流程</span><h2>工作台</h2><p>不用研究全部菜单：按下面四步走。每一步页面都会给出当前状态和下一步；默认只显示必要参数，需要细节时再切到专家模式。</p></div>
-      <div class="hw-hero-actions">
-        ${next ? `<button class="btn btn-primary" type="button" data-hw-go="${esc(next.action)}">继续下一步：${esc(next.title)} →</button>` : ''}
-        <button class="btn btn-small" type="button" data-hw-action="wizard">新建项目向导</button>
-        <button class="btn btn-ghost btn-small" type="button" data-hw-action="demo">一键体验示例项目</button>
-      </div>
-    </section>
+    const projectOptions = ['<option value="">未选择云端项目</option>', ...state.projects.map((p) => `<option value="${esc(p.id)}"${String(p.id) === String(state.projectId) ? ' selected' : ''}>${esc(p.name || p.code || p.id)}${p.stage ? ` · ${esc(stageLabel(p.stage))}` : ''}</option>`)].join('');
+    const canDesign = hasPerm('design:access');
+    const localProjects = global.ProjectStore?.list?.().records || [];
+    const libraryRows = [
+      ...state.projects.map((p) => `<button class="hw-library-row" type="button" data-hw-cloud-project="${esc(p.id)}"><strong>${esc(p.name || p.code || p.id)}</strong><span>云端项目${p.stage ? ` · ${esc(stageLabel(p.stage))}` : ''}</span><small>切换到这个项目</small></button>`),
+      ...localProjects.map((p) => `<button class="hw-library-row hw-library-row--local" type="button" data-hw-local-project="${esc(p.id)}"><strong>${esc(p.name || p.id)}</strong><span>本机草稿 · v${esc(p.versionNo || 1)}</span><small>机柜 ${esc(p.totalRacks || '—')} · 打开设计规划</small></button>`)
+    ].join('');
+    const nextButton = next ? `<div class="hw-hero-actions"><button class="btn btn-primary" type="button" data-hw-go="${esc(next.action)}">继续下一步：${esc(next.title)} →</button><button class="hw-quiet-link" type="button" data-hw-action="demo">先用示例数据体验一下</button></div>` : '';
+    const actionCards = canDesign ? `<div class="hw-action-grid">
+      <button class="hw-action-card hw-action-card--primary" type="button" data-hw-action="wizard">
+        <span class="hw-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+        <strong>新建项目</strong><p>少量参数，两步确认 BOM 后进入机柜设计</p><span class="hw-action-link">开始配置 <span aria-hidden="true">→</span></span>
+      </button>
+      <button class="hw-action-card hw-action-card--import" type="button" data-hw-action="import">
+        <span class="hw-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></span>
+        <strong>导入 BOM</strong><p>上传自有清单，匹配字段后直接继续设计</p><span class="hw-action-link">第三方 Excel / CSV <span aria-hidden="true">→</span></span>
+      </button>
+      <button class="hw-action-card" type="button" data-hw-action="library">
+        <span class="hw-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 6h6l2 2h8v11a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/></svg></span>
+        <strong>打开已有项目</strong><p>${state.projects.length || localProjects.length ? `找到 ${state.projects.length} 个云端项目和 ${localProjects.length} 个本机草稿` : '查看云端项目或本机浏览器保存的草稿'}</p><span class="hw-action-link">继续之前的项目 <span aria-hidden="true">→</span></span>
+      </button>
+    </div>` : (hasPerm('ops:access') ? `<div class="hw-action-grid"><button class="hw-action-card" type="button" data-hw-go="ops"><span class="hw-action-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v12H4zM8 20h8M12 16v4M7 8l3 3-3 3m6-3 3 3-3 3"/></svg></span><strong>进入项目运维</strong><p>打开运维大屏、告警处置和拓扑指引</p><span class="hw-action-link">前往运维中心 →</span></button></div>` : next ? `<div class="hw-action-grid"><button class="hw-action-card" type="button" data-hw-go="${esc(next.action)}"><strong>${esc(next.title)}</strong><p>继续当前账号可执行的下一步</p><span class="hw-action-link">继续下一步 →</span></button></div>` : '<p class="hw-empty">当前账号暂无可执行的工作入口。</p>');
+    const progress = steps.map((step) => `<button class="hw-step${step.done ? ' is-done' : ''}" type="button" data-hw-step="${esc(step.key)}" data-hw-go="${esc(step.action)}">
+      <span class="hw-step-no">${esc(step.index)}</span><span class="hw-step-copy"><strong>${esc(step.title)}</strong><small>${step.done ? '已完成' : '待完成'}</small></span><span class="hw-badge${step.done ? ' ok' : ''}">${step.done ? '已完成' : '进入 →'}</span>
+    </button>`).join('');
+    root.innerHTML = `<section class="hw-intro"><span class="eyebrow">WORKBENCH · 项目工作台</span><h1>从什么方式开始？</h1><p>创建项目、导入现有清单，或者继续之前的工作。不需要先读完所有模块。</p></section>
     ${state.error ? `<p class="hw-error" role="alert">${esc(state.error)}</p>` : ''}
     ${state.notice ? `<p class="hw-notice" role="status">${esc(state.notice)}</p>` : ''}
-    <section class="hw-project-bar">
-      <div><span>当前云端项目</span><strong>${esc(project?.name || project?.code || '未选择')}</strong>${state.projectStage ? `<small>阶段：${esc(state.projectStage)}</small>` : ''}</div>
-      ${online() ? `<label><span>切换项目</span><select data-hw-project>${projectOptions}</select></label>` : '<small>离线模式：可先体验 BOM / 设计规划；登录后可保存云端项目版本。</small>'}
-      ${online() && !hasPerm('design:access') ? '<small>当前账号无 BOM/设计规划权限，可直接进入项目运维。</small>' : ''}
+    ${actionCards}
+    <section class="hw-current" aria-label="当前项目">
+      <div class="hw-current-meta"><span>当前项目</span><strong>${esc(project?.name || project?.code || '尚未选择项目')}</strong><small>${state.projectStage ? `阶段：${esc(stageLabel(state.projectStage))}` : (online() ? '新建或选择已有项目后，这里会显示进度' : '本机离线工作；可创建或导入 BOM')}</small></div>
+      ${online() ? `<label><span>快速切换项目</span><select data-hw-project aria-label="快速切换项目">${projectOptions}</select></label>` : '<span class="hw-offline">本机离线</span>'}
     </section>
-    <section class="hw-steps" aria-label="四步流程">${cards || '<p class="hw-empty">当前账号暂无可用的流程入口。</p>'}</section>
-    <p class="hw-tip">提示：顶部导航仍保留各模块入口；新手建议从工作台的“继续下一步”开始。状态会自动根据当前项目进度刷新。</p>
+    ${state.showLibrary ? `<section class="hw-library" aria-label="已有项目列表">${libraryRows || '<p class="hw-empty">还没有云端项目或本机草稿。请先新建一个项目或导入一份 BOM。</p>'}</section>` : ''}
+    <section class="hw-continue" aria-label="当前进度"><div><h2>项目进度</h2><small>按以下四步推进；每一步都可以单独返回。</small></div>${nextButton}</section>
+    <section class="hw-progress" aria-label="四步流程">${progress}</section>
+    ${hasPerm('ops:access') ? `<a class="hw-quiet-link" data-hw-go="ops" href="#" onclick="return false">只做项目运维？直接进入运维中心 →</a>` : ''}
     <div data-hw-dialog-host></div>`;
     renderWizard();
   }
@@ -196,13 +256,20 @@
 
   function onClick(event) {
     const goButton = event.target.closest('[data-hw-go]');
-    if (goButton) { state.error = ''; go(goButton.dataset.hwGo); return; }
+    if (goButton) { event.preventDefault(); state.error = ''; go(goButton.dataset.hwGo); return; }
+    const cloud = event.target.closest('[data-hw-cloud-project]');
+    if (cloud) { event.preventDefault(); return chooseCloudProject(cloud.dataset.hwCloudProject); }
+    const local = event.target.closest('[data-hw-local-project]');
+    if (local) { event.preventDefault(); return openLocalProject(local.dataset.hwLocalProject); }
     const actionButton = event.target.closest('[data-hw-action]');
     if (!actionButton) return;
+    event.preventDefault();
     const action = actionButton.dataset.hwAction;
     if (action === 'wizard') return openWizard();
     if (action === 'wizard-close') { state.wizard = null; render(); return; }
     if (action === 'demo') return runDemo();
+    if (action === 'import') return openImport();
+    if (action === 'library') return openLibrary();
   }
 
   function onChange(event) {
