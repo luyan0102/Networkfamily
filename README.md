@@ -6,9 +6,6 @@
 
 ![NetworkFamily 预览](assets/preview-desktop.png)
 
-> 896 柜 / 三层计算网示例：![896 柜三层示例](assets/preview-896.png)
-
-> InfiniBand 模式（112 柜 / 7 SU Group）：![IB 模式预览](assets/preview-ib.png)
 
 
 ## 与架构呈现会话的协作
@@ -123,7 +120,7 @@ python3 -m http.server 8765
 ## 主要变化
 
 - **全屏 BOM 工作区**：BOM 工具栏新增“全屏查看”，使用整块视口阅读物料清单，保留搜索、筛选、物料分组和展开/折叠。支持原生全屏及页内回退，`Esc` 或按钮退出并自动恢复焦点、滚动和操作状态；390px 手机端也可用。
-- **AOLANI 品牌**：使用公司 logo，整体色板切换为 logo 的薄荷绿 + 紫色 + 深海军蓝。
+- **品牌视觉**：采用薄荷绿 + 紫色 + 深海军蓝配色；页面不展示外部公司 logo。
 - **服务器 BOM / 网络 BOM 分离**：BOM 视图可切换“网络 BOM / 服务器 BOM / 全部”。
 - **服务器只计数量与端口形态**：HPS 服务器支持 2×400G / 4×400G / 4×200G；其他服务器（CPU / 管理 / 存储等）统一按端口形态进入 BOM，可添加多组。
 - **服务器端口形态扩展**：100G×2、200G×2、100G×4、200G×4、100G×8、100G×16。
@@ -260,7 +257,6 @@ RoCE 182 柜 Leaf 侧的取整说明也完整写入物料行：每台 Leaf 平�
 - [InfiniBand 样例（中文）](assets/BOM-GB300-ib-112racks.xlsx)
 - [InfiniBand 样例（English）](assets/BOM-GB300-ib-112racks-en.xlsx)
 
-摘要页预览：[Excel Summary Preview](assets/bom-summary-preview.png)
 
 CSV 仍用于轻量级纯文本导出；JSON 保留全部输入与计算对象，便于系统间继续处理。
 
@@ -507,7 +503,7 @@ IB 校验：
 ```text
 .
 ├── index.html                 # 页面结构
-├── styles.css                 # AOLANI 视觉系统 / 响应式
+├── styles.css                 # NetworkFamily 视觉系统 / 响应式
 ├── architecture-editor.css    # 架构编辑、差值预览与弹窗样式
 ├── topology-editor.css        # 独立物理拓扑画布与属性面板
 ├── js/
@@ -535,11 +531,7 @@ IB 校验：
 ├── exchange/                 # 只读交换 JSON、基线快照与协议说明
 ├── scripts/                  # 原子导出、脚本级结构校验
 ├── assets/
-│   ├── aolani-logo.png        # AOLANI 透明 logo
-│   ├── preview-desktop.png    # 桌面预览
-│   ├── preview-mobile.png     # 手机预览
-│   ├── preview-896.png        # 896 柜三层预览
-│   └── preview-ib.png         # IB 模式预览
+│   └── preview-desktop.png    # 当前桌面预览（无外部品牌标识）
 └── README.md
 ```
 
@@ -653,4 +645,4 @@ B300 专项验收当前为 **50 项 RD 引擎测试、8 项拓扑测试、47 项
 
 ---
 
-AOLANI BOM Studio · 仅用于架构规划与 BOM 范围对齐。
+NetworkFamily · 仅用于架构规划与 BOM 范围对齐。
