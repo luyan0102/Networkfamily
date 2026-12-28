@@ -162,3 +162,24 @@ Target WCAG 2.2 AA: visible mint focus, explicit labels, complete keyboard workf
 | Deployed connection and implementation routes still depend on runtime auth, API discovery, and proxy configuration | Runtime API integration | Backend routes are deployed, but the reference-known path-prefixed proxy/UI error can still make a request unavailable in a particular deployment | Preserve and surface the real HTTP/path error; never convert it to a success chip or fabricate a local authority |
 | Source preview is deterministic, not physical cabling automation | `pc-merge-summary` and T3 source workflow | A preview can compare and prefill planned data, but cannot claim cables were installed, verified, or physically connected | Apply remains explicit; implementation evidence comes from the existing backend workflow |
 | At <=760px, transient toasts and the shown back-to-top control move to document flow at the document end instead of overlaying content | Direct-body `#toast`, `#nfToast`, and `.to-top` only | Preventing fixed mobile obstruction takes priority; a toast triggered far above the document end may be less noticeable. Actual `.show` success/error content remains rendered, origin/component errors remain inline, timers are unchanged, and back-to-top click/`hidden` behavior is preserved | Revisit only through an approved non-obscuring mobile notification design; do not restore fixed blockers or hide error content |
+
+## 10. Task-first workbench
+
+The workbench is a task launcher, not a second dashboard. It must answer three questions before exposing a dense project editor: **Where do I start a project? How do I bring in an existing BOM? Where is my current project?**
+
+### Layout and information hierarchy
+
+- A compact project header identifies the selected project and current stage; project selection is the only always-visible selector.
+- Three primary start actions are content-first cards, not nav links: **新建项目**, **导入 BOM**, **打开已有项目**. They use direct verbs and one-line outcomes; advanced modes and examples are secondary text actions, never a parallel button row.
+- Progress is a four-block stepper (BOM calculation, design planning, delivery, operations) with one result button: **继续下一步**. Each block has a short state, no nested table or long hint. For delivery-free accounts the next step becomes operations, rather than a permission error.
+- A quiet text link opens operations independently for accounts with only operations permission. No permissions screen blocks all cards when a project is not selected.
+- Uses existing palette tokens: mint only for primary next action and selected progress, purple only for references. Use 4px spacing increments, existing `--line`, `--panel`, and typography tokens. Card surfaces use restrained backgrounds and borders, not heavier shadows or a new branding gradient.
+- Buttons remain real native buttons; start actions provide descriptive `data-hw-go`/`data-hw-action` values and keyboard focus. Mobile layout is one column with start action buttons full width; progress remains meaningful through text, not color alone.
+- Offline is visible in the project selector, not a warning banner. No non-interactive animations, progress spinners, fake sample metrics, or extra modal dialogs for the default landing action.
+
+### Interaction decisions
+
+- `新建项目` opens the existing two-stage wizard and preserves its inputs and result review.
+- `导入 BOM` opens design planning and transfers to the third-party import dialog in the unified source hub; it does not open a second independent upload flow.
+- `打开已有项目` expands a compact inline list of cloud projects and browser drafts; choosing a cloud project keeps the user on the workbench and updates progress and stage instead of redirecting to another workspace.
+- `继续下一步` opens the first incomplete available stage. Existing workspace selectors remain stable (`data-workspace`, `data-hw-*`) so browser tests and specialist tools remain usable.
